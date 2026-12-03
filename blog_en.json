@@ -1,0 +1,103 @@
+{
+ "nav_label": "Blog",
+ "index": {
+  "slug": "blog",
+  "alt": "blog",
+  "title": "Rapid Reforest Blog: Atlantic Forest and Wildlife",
+  "desc": "Articles about Brazil's Atlantic Forest, its animals and trees, deforestation, and how reforestation reconnects the forest.",
+  "h1": "Blog",
+  "lede": "Stories from Brazil's Atlantic Forest: the animals, the trees, and the work of reconnecting the forest.",
+  "hero": "forest-walk.jpg"
+ },
+ "labels": {
+  "published": "Published",
+  "reading": "min read",
+  "sources": "Sources",
+  "related": "Keep reading",
+  "back": "All articles",
+  "photos": "Photos"
+ },
+ "posts": [
+  {
+   "slug": "atlantic-forest",
+   "alt": "mata-atlantica",
+   "title": "Atlantic Forest Facts: Animals, Location and What's Left",
+   "desc": "What Brazil's Atlantic Forest is, where it is, its animals and trees, how much of it is left, and how reconnecting forest fragments can bring it back.",
+   "h1": "The Atlantic Forest: Brazil's other rainforest",
+   "lede": "One of the richest ecosystems on Earth, home to more than half of all Brazilians, and one of the most endangered.",
+   "hero": "mamanguape-aerial.jpg",
+   "hero_alt": "Aerial view of Atlantic Forest fragments in Mamanguape, Paraíba, Brazil",
+   "date": "2026-12-02",
+   "date_label": "December 2, 2026",
+   "excerpt": "Where it is, which animals and trees live there, how much is left, and why reconnecting the fragments is the way to bring it back.",
+   "sources": [
+    [
+     "Atlas da Mata Atlântica registra menor índice histórico de desmatamento (INPE, 2026)",
+     "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/atlas-da-mata-atlantica-registra-menor-indice-historico-de-desmatamento-em-40-anos-de-monitoramento"
+    ],
+    [
+     "Bioma mais devastado, Mata Atlântica luta para manter biodiversidade (Agência Senado, 2024)",
+     "https://www12.senado.leg.br/noticias/infomaterias/2024/01/bioma-mais-devastado-mata-atlantica-luta-para-manter-biodiversidade"
+    ],
+    [
+     "Estimativa da população brasileira que vive no bioma Mata Atlântica (Anais da Academia Brasileira de Ciências)",
+     "https://www.scielo.br/j/aabc/a/8G9fDxWtm8d4B6tXxKCbN7x/?lang=en"
+    ]
+   ]
+  },
+  {
+   "slug": "golden-lion-tamarin",
+   "alt": "mico-leao-dourado",
+   "title": "Golden Lion Tamarin Facts: Habitat, Diet and Recovery",
+   "desc": "Everything about the golden lion tamarin: where it lives, what it eats, why it nearly went extinct, and how forest corridors helped it recover.",
+   "h1": "Golden lion tamarin: the monkey Brazil almost lost",
+   "lede": "In the 1970s about 200 were left. Today there are about 4,800. The difference was reconnecting the forest.",
+   "hero": "stock-misty-forest.jpg",
+   "hero_alt": "Misty Atlantic Forest",
+   "date": "2026-12-02",
+   "date_label": "December 2, 2026",
+   "excerpt": "Where it lives, what it eats, why it nearly went extinct, and what its recovery teaches us about forest corridors.",
+   "sources": [
+    [
+     "Ficha da espécie Leontopithecus rosalia (ICMBio)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/mico-leao-dourado/ficha-leontopithecus-rosalia.pdf"
+    ],
+    [
+     "Population census shows 31% increase in wild golden lion tamarins (Save the Golden Lion Tamarin)",
+     "https://www.savetheliontamarin.org/news/population-census-shows-31-increase-in-wild-glts"
+    ],
+    [
+     "Viaduto vegetado para mico-leão-dourado é concluído no Rio de Janeiro (Jornal do Brasil, 2020)",
+     "https://www.jb.com.br/pais/ecologia/2020/08/1024960-viaduto-vegetado-para-mico-leao-dourado-e-concluido-no-rio-de-janeiro.html"
+    ]
+   ]
+  },
+  {
+   "slug": "toucan",
+   "alt": "tucano",
+   "title": "Toucan Facts: Types, Diet and Role in the Rainforest",
+   "desc": "Meet Brazil's toucans: what the bill is for, what they eat, and why they are essential for spreading the seeds of Atlantic Forest trees.",
+   "h1": "Toucans: the gardeners of the rainforest",
+   "lede": "That giant bill isn't just for show. It's how toucans spread the large seeds that make the forest grow.",
+   "hero": "hero-forest.jpg",
+   "hero_alt": "Atlantic Forest canopy",
+   "date": "2026-12-02",
+   "date_label": "December 2, 2026",
+   "excerpt": "Which toucans live in Brazil, what the bill is for, and why the forest changes when toucans disappear.",
+   "sources": [
+    [
+     "Escassez de aves pode afetar evolução de plantas (Revista Pesquisa FAPESP, sobre Galetti et al., Science, 2013)",
+     "https://revistapesquisa.fapesp.br/escassez-de-aves-pode-afetar-evolucao-de-plantas/"
+    ],
+    [
+     "Tucano-de-bico-verde (Prefeitura de São Paulo, Secretaria do Verde e do Meio Ambiente)",
+     "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11287"
+    ],
+    [
+     "Tattersall et al. Heat exchange from the toucan bill reveals a controllable vascular thermal radiator (Science, 2009)",
+     "https://doi.org/10.1126/science.1175553"
+    ]
+   ]
+  }
+ ]
+}

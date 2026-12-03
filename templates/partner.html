@@ -1,0 +1,93 @@
+<section class="hero short">
+  <img class="bg" src="img/field-group.jpg" alt="{{hero_alt}}">
+  <div class="wrap">
+    <h1>{{hero_h1}}</h1>
+    <p class="lede">{{hero_lede}}</p>
+    <div class="actions"><a class="btn btn-gold" href="#form">{{btn_talk}}</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2>{{fund_h2}}</h2>
+      <p>{{fund_p}}</p>
+      <ul class="checks">
+        <li>{{fund_1}}</li>
+        <li>{{fund_2}}</li>
+        <li>{{fund_3}}</li>
+        <li>{{fund_4}}</li>
+      </ul>
+    </div>
+    <div>
+      <h2>{{get_h2}}</h2>
+      <p>{{get_p}}</p>
+      <ul class="checks">
+        <li>{{get_1}}</li>
+        <li>{{get_2}}</li>
+        <li>{{get_3}}</li>
+        <li>{{get_4}}</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap">
+    <div class="intro"><h2>{{how_h2}}</h2></div>
+    <ol class="steps">
+      <li><h3>{{s1_h}}</h3><p>{{s1_p}}</p></li>
+      <li><h3>{{s2_h}}</h3><p>{{s2_p}}</p></li>
+      <li><h3>{{s3_h}}</h3><p>{{s3_p}}</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <img src="img/drone-launch.jpg" alt="{{trust_alt}}" loading="lazy">
+    <div>
+      <h2>{{trust_h2}}</h2>
+      <p>{{trust_p}}</p>
+      <p class="logos-label">{{logos_label}}</p>
+      <div class="logos">
+        <img src="img/logo-adobe.png" alt="Adobe" loading="lazy">
+        <img src="img/logo-linkedin.png" alt="LinkedIn" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="form">
+  <div class="wrap two-col">
+    <div>
+      <h2>{{form_h2}}</h2>
+      <p>{{form_p}}</p>
+    </div>
+    <form class="form" name="partnership" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="company_site">
+      <input type="hidden" name="form-name" value="partnership">
+      <p class="hidden"><label>Leave empty <input name="company_site"></label></p>
+      <div class="row">
+        <div><label for="p-name">{{f_name}}</label><input id="p-name" name="name" autocomplete="name" required></div>
+        <div><label for="p-company">{{f_company}}</label><input id="p-company" name="company" autocomplete="organization" required></div>
+      </div>
+      <div class="row">
+        <div><label for="p-email">{{f_email}}</label><input id="p-email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="p-country">{{f_country}}</label><input id="p-country" name="country" autocomplete="country-name"></div>
+      </div>
+      <div>
+        <label for="p-size">{{f_size}}</label>
+        <select id="p-size" name="company_size">
+          <option value="">{{f_choose}}</option>
+          <option>1–50</option><option>51–250</option><option>251–1,000</option><option>1,000+</option>
+        </select>
+      </div>
+      <div>
+        <label for="p-msg">{{f_msg}}</label>
+        <textarea id="p-msg" name="message"></textarea>
+        <p class="hint">{{f_hint}}</p>
+      </div>
+      <div><button class="btn btn-dark" type="submit">{{f_submit}}</button></div>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,17 @@
+<section class="section">
+  <div class="wrap">
+    <h1>{{h1}}</h1>
+    <p class="lede-dark" id="ty-result" hidden>{{result_a}} <strong id="ty-trees"></strong> {{result_b}} <strong id="ty-tonnes"></strong> {{result_c}}</p>
+    <p>{{p}}</p>
+    <div class="actions">
+      <a class="btn btn-dark" href="corporate-gifts.html">{{btn1}}</a>
+      <a class="btn btn-gold" href="tree-calculator.html">{{btn2}}</a>
+    </div>
+  </div>
+</section>
+<script>
+try{const r=JSON.parse(sessionStorage.getItem('rr-calc')||'null');
+if(r&&r.trees){document.getElementById('ty-trees').textContent=Number(r.trees).toLocaleString(document.documentElement.lang);
+document.getElementById('ty-tonnes').textContent=Number(r.tonnes).toLocaleString(document.documentElement.lang);
+document.getElementById('ty-result').hidden=false;}}catch(e){}
+</script>

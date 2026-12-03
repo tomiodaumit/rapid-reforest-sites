@@ -1,0 +1,94 @@
+<section class="hero shade-left">
+  <img class="bg pos-top" src="img/capuchin-branch.jpg" alt="{{hero_alt}}">
+  <div class="wrap">
+    <h1>{{hero_h1}}</h1>
+    <p class="lede">{{hero_lede}}</p>
+    <div class="actions"><a class="btn btn-gold" href="#get">{{btn_get}}</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2>{{inside_h2}}</h2>
+      <p>{{inside_p}}</p>
+      <ul class="checks">
+        <li>{{inside_1}}</li>
+        <li>{{inside_2}}</li>
+        <li>{{inside_3}}</li>
+        <li>{{inside_4}}</li>
+        <li>{{inside_5}}</li>
+      </ul>
+    </div>
+    <div class="facts-card">
+      <dl>
+        <div><dt>{{k_age}}</dt><dd>{{v_age}}</dd></div>
+        <div><dt>{{k_time}}</dt><dd>{{v_time}}</dd></div>
+        <div><dt>{{k_subjects}}</dt><dd>{{v_subjects}}</dd></div>
+        <div><dt>{{k_standards}}</dt><dd>{{v_standards}}</dd></div>
+        <div><dt>{{k_materials}}</dt><dd>{{v_materials}}</dd></div>
+        <div><dt>{{k_cost}}</dt><dd>{{v_cost}}</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap">
+    <div class="intro"><h2>{{plan_h2}}</h2><p>{{plan_p}}</p></div>
+    <ol class="steps">
+      <li><h3>{{l1_h}}</h3><p>{{l1_p}}</p></li>
+      <li><h3>{{l2_h}}</h3><p>{{l2_p}}</p></li>
+      <li><h3>{{l3_h}}</h3><p>{{l3_p}}</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section tint" id="get">
+  <div class="wrap two-col">
+    <div>
+      <h2>{{form_h2}}</h2>
+      <p>{{form_p}}</p>
+      <div class="fact"><p>{{form_fact}}</p></div>
+    </div>
+    <form class="form" name="lesson-plan" method="POST" action="teacher-thanks.html" data-netlify="true" netlify-honeypot="company_site">
+      <input type="hidden" name="form-name" value="lesson-plan">
+      <p class="hidden"><label>Leave empty <input name="company_site"></label></p>
+      <input type="hidden" name="language" value="{{lang_code}}">
+      <div class="row">
+        <div><label for="t-name">{{f_name}}</label><input id="t-name" name="name" autocomplete="name" required></div>
+        <div><label for="t-email">{{f_email}}</label><input id="t-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="row">
+        <div>
+          <label for="t-role">{{f_role}}</label>
+          <select id="t-role" name="role">
+            <option>{{r_teacher}}</option><option>{{r_school}}</option><option>{{r_parent}}</option><option>{{r_other}}</option>
+          </select>
+        </div>
+        <div><label for="t-school">{{f_school}}</label><input id="t-school" name="school" autocomplete="organization"></div>
+      </div>
+      <div class="row">
+        <div><label for="t-country">{{f_country}}</label><input id="t-country" name="country" autocomplete="country-name"></div>
+        <div><label for="t-students">{{f_students}}</label><input id="t-students" name="students" type="number" min="1" inputmode="numeric"></div>
+      </div>
+      <label class="check"><input type="checkbox" name="newsletter" value="yes" checked> {{f_news}}</label>
+      <div><button class="btn btn-dark" type="submit">{{f_submit}}</button></div>
+      <p class="hint">{{f_privacy}}</p>
+    </form>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2>{{why_h2}}</h2>
+      <p>{{why_p1}}</p>
+      <p>{{why_p2}}</p>
+    </div>
+    <figure class="figure">
+      <img src="img/projeto-muda.jpg" alt="{{fig_alt}}" loading="lazy">
+      <figcaption>{{fig_cap}}</figcaption>
+    </figure>
+  </div>
+</section>

@@ -1,0 +1,140 @@
+<section class="hero shade-left">
+  <img class="bg" src="img/stock-misty-forest.jpg" alt="{{hero_alt}}">
+  <div class="wrap">
+    <h1>{{hero_h1}}</h1>
+    <p class="lede">{{hero_lede}}</p>
+    <div class="actions"><a class="btn btn-gold" href="#calc">{{btn_start}}</a></div>
+  </div>
+</section>
+
+<section class="section tint" id="calc">
+  <div class="wrap">
+    <div class="intro">
+      <h2>{{calc_h2}}</h2>
+      <p>{{calc_p}}</p>
+    </div>
+    <div class="fp" data-car="{{f_car}}" data-short="{{f_short}}" data-medium="{{f_medium}}" data-long="{{f_long}}" data-elec="{{f_elec}}" data-tree="140" data-price="{{price_num}}" data-locale="{{locale}}" data-currency="{{currency}}">
+      <div class="fp-in">
+        <fieldset>
+          <legend>{{car_legend}}</legend>
+          <label for="fp-car">{{car_label}}</label>
+          <input id="fp-car" type="number" min="0" step="10" value="{{car_default}}" inputmode="numeric">
+        </fieldset>
+        <fieldset>
+          <legend>{{fly_legend}}</legend>
+          <p class="hint">{{fly_hint}}</p>
+          <div class="fp-3">
+            <div><label for="fp-short">{{fly_short}}</label><input id="fp-short" type="number" min="0" value="1" inputmode="numeric"></div>
+            <div><label for="fp-medium">{{fly_medium}}</label><input id="fp-medium" type="number" min="0" value="0" inputmode="numeric"></div>
+            <div><label for="fp-long">{{fly_long}}</label><input id="fp-long" type="number" min="0" value="0" inputmode="numeric"></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>{{home_legend}}</legend>
+          <div class="fp-2">
+            <div><label for="fp-kwh">{{kwh_label}}</label><input id="fp-kwh" type="number" min="0" step="10" value="{{kwh_default}}" inputmode="numeric"></div>
+            <div><label for="fp-people">{{people_label}}</label><input id="fp-people" type="number" min="1" value="2" inputmode="numeric"></div>
+          </div>
+        </fieldset>
+      </div>
+      <div class="fp-out" aria-live="polite">
+        <p class="fp-kicker">{{out_kicker}}</p>
+        <p class="fp-trees"><strong id="fp-trees">0</strong> {{out_trees}}</p>
+        <p class="fp-co2">{{out_co2_a}} <strong id="fp-tonnes">0</strong> {{out_co2_b}}</p>
+        <ul class="fp-bars" aria-label="{{out_breakdown}}">
+          <li><span>{{bar_car}}</span><span class="bar"><i id="bar-car"></i></span><span id="val-car"></span></li>
+          <li><span>{{bar_fly}}</span><span class="bar"><i id="bar-fly"></i></span><span id="val-fly"></span></li>
+          <li><span>{{bar_home}}</span><span class="bar"><i id="bar-home"></i></span><span id="val-home"></span></li>
+        </ul>
+        <p class="fp-cost">{{out_cost_a}} <strong id="fp-cost">0</strong></p>
+        <a class="btn" href="#save">{{btn_save}}</a>
+      </div>
+    </div>
+    <p class="hint">{{calc_note}}</p>
+  </div>
+</section>
+
+<section class="section" id="save">
+  <div class="wrap two-col">
+    <div>
+      <h2>{{save_h2}}</h2>
+      <p>{{save_p}}</p>
+      <ul class="checks">
+        <li>{{save_1}}</li>
+        <li>{{save_2}}</li>
+        <li>{{save_3}}</li>
+      </ul>
+    </div>
+    <form class="form" name="tree-calculator" method="POST" action="calculator-thanks.html" data-netlify="true" netlify-honeypot="company_site">
+      <input type="hidden" name="form-name" value="tree-calculator">
+      <p class="hidden"><label>Leave empty <input name="company_site"></label></p>
+      <input type="hidden" name="trees_needed" id="h-trees">
+      <input type="hidden" name="tonnes_per_year" id="h-tonnes">
+      <input type="hidden" name="language" value="{{lang_code}}">
+      <div class="row">
+        <div><label for="s-name">{{f_name}}</label><input id="s-name" name="name" autocomplete="given-name" required></div>
+        <div><label for="s-email">{{f_email}}</label><input id="s-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label class="check"><input type="checkbox" name="newsletter" value="yes" checked> {{f_news}}</label>
+      <div><button class="btn btn-dark" type="submit">{{f_submit}}</button></div>
+      <p class="hint">{{f_privacy}}</p>
+    </form>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap">
+    <div class="intro"><h2>{{faq_h2}}</h2></div>
+    <div class="faq">
+      <div><h3>{{q1}}</h3><p>{{a1}}</p></div>
+      <div><h3>{{q2}}</h3><p>{{a2}}</p></div>
+      <div><h3>{{q3}}</h3><p>{{a3}}</p></div>
+      <div><h3>{{q4}}</h3><p>{{a4}}</p></div>
+      <div><h3>{{q5}}</h3><p>{{a5}}</p></div>
+      <div><h3>{{q6}}</h3><p>{{a6}}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="intro">
+      <h2>{{method_h2}}</h2>
+      <p>{{method_p}}</p>
+    </div>
+    <ul class="sources">
+      <li>{{src_tree}}</li>
+      <li>{{src_car}}</li>
+      <li>{{src_fly}}</li>
+      <li>{{src_elec}}</li>
+    </ul>
+    <div class="actions mt">
+      <a class="btn btn-dark" href="corporate-gifts.html">{{btn_gifts}}</a>
+      <a class="btn btn-gold" href="teachers.html">{{btn_teachers}}</a>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">{{faq_ld}}</script>
+<script>
+(()=>{
+  const c=document.querySelector('.fp'), d=c.dataset, $=id=>document.getElementById(id);
+  const nf=new Intl.NumberFormat(d.locale), nf1=new Intl.NumberFormat(d.locale,{maximumFractionDigits:1,minimumFractionDigits:1});
+  const money=new Intl.NumberFormat(d.locale,{style:'currency',currency:d.currency,maximumFractionDigits:0});
+  const v=id=>Math.max(0,parseFloat($(id).value)||0);
+  const upd=()=>{
+    const car=v('fp-car')*52*+d.car;
+    const fly=v('fp-short')*+d.short+v('fp-medium')*+d.medium+v('fp-long')*+d.long;
+    const home=v('fp-kwh')*12*+d.elec/Math.max(1,v('fp-people'));
+    const kg=car+fly+home, trees=Math.ceil(kg/+d.tree), t=kg/1000;
+    $('fp-trees').textContent=nf.format(trees);
+    $('fp-tonnes').textContent=nf1.format(t);
+    $('fp-cost').textContent=money.format(trees*+d.price);
+    const max=Math.max(car,fly,home,1);
+    [['car',car],['fly',fly],['home',home]].forEach(([k,x])=>{$('bar-'+k).style.width=(x/max*100)+'%';$('val-'+k).textContent=nf1.format(x/1000)+' t';});
+    $('h-trees').value=trees; $('h-tonnes').value=t.toFixed(1);
+    try{sessionStorage.setItem('rr-calc',JSON.stringify({trees:trees,tonnes:t.toFixed(1)}));}catch(e){}
+  };
+  c.querySelectorAll('input').forEach(i=>i.addEventListener('input',upd)); upd();
+})();
+</script>

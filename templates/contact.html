@@ -1,0 +1,26 @@
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h1>{{h1}}</h1>
+      <p>{{p}}</p>
+      <p>{{email_label}} <a href="mailto:contact@rapidreforest.com">contact@rapidreforest.com</a></p>
+      <p>{{partner_note}} <a class="more" href="partner.html">{{partner_link}}</a></p>
+    </div>
+    <form class="form" name="contact" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="company_site">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hidden"><label>Leave empty <input name="company_site"></label></p>
+      <div class="row">
+        <div><label for="c-name">{{f_name}}</label><input id="c-name" name="name" autocomplete="name" required></div>
+        <div><label for="c-email">{{f_email}}</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div>
+        <label for="c-topic">{{f_topic}}</label>
+        <select id="c-topic" name="topic">
+          <option>{{t1}}</option><option>{{t2}}</option><option>{{t3}}</option><option>{{t4}}</option>
+        </select>
+      </div>
+      <div><label for="c-msg">{{f_msg}}</label><textarea id="c-msg" name="message" required></textarea></div>
+      <div><button class="btn btn-dark" type="submit">{{f_submit}}</button></div>
+    </form>
+  </div>
+</section>

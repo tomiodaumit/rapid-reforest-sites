@@ -1,0 +1,132 @@
+{
+ "html_lang": "en",
+ "page_size": "Letter",
+ "pdf_name": "forest-detectives-lesson-plan.pdf",
+ "footer": "Forest Detectives · Free lesson plan by Rapid Reforest",
+ "name_line": "Name: ______________________  Date: ________",
+ "kicker": "Free lesson plan · Ages 10–14",
+ "title": "Forest Detectives: the Atlantic Forest and the blond capuchin",
+ "subtitle": "Two ready-to-teach lessons on rainforest ecosystems, food webs and tree carbon, built around one of Brazil's rarest monkeys and a real restoration project.",
+ "meta": [["Ages", "10–14 (grades 5–8)"], ["Time", "Two 50-minute lessons"], ["Subjects", "Science, geography, math"]],
+ "ov_h": "Teacher overview",
+ "big_idea_k": "Big idea:",
+ "big_idea": "When a forest is cut into separate pieces, animals get stranded. Planting native trees in the gaps can reconnect the forest, bring wildlife back together and take carbon dioxide out of the air.",
+ "goals_h": "Learning goals",
+ "goals": [
+  "Describe the Atlantic Forest and how much of it is left.",
+  "Explain how a food web links living things, and what happens when habitat is broken into fragments.",
+  "Use ratios to estimate how many trees would absorb a given amount of carbon dioxide (CO₂).",
+  "Design and justify a plan to reconnect two forest fragments with a corridor."
+ ],
+ "std_h": "Standards",
+ "standards": [
+  "NGSS MS-LS2-2: patterns of interactions among organisms across ecosystems",
+  "NGSS MS-LS2-5: evaluating solutions for maintaining biodiversity",
+  "Math: ratios and rates (CCSS 6.RP.A.3)",
+  "Brazil BNCC EF07CI07: Brazilian ecosystems"
+ ],
+ "mat_h": "Materials",
+ "materials": [
+  "Worksheets 1–4 (print one per student; Worksheet 2 one set per group)",
+  "Scissors and colored pencils (green and blue)",
+  "A ball of yarn or string",
+  "Optional: a projector to show the photos in this pack"
+ ],
+ "vocab_h": "Key words",
+ "vocab": [
+  ["Habitat", "the place where an animal or plant naturally lives"],
+  ["Native species", "a plant or animal that belongs in a place naturally"],
+  ["Fragmentation", "when one large habitat is broken into small, separate pieces"],
+  ["Corridor", "a strip of habitat that connects two fragments"],
+  ["Food web", "all the feeding links between living things in an ecosystem"],
+  ["Carbon dioxide (CO₂)", "a gas that traps heat in the atmosphere; trees take it in to grow"],
+  ["Endangered", "at high risk of disappearing from the wild"]
+ ],
+ "lessons": [
+  {"h": "Lesson 1: Forest detectives", "intro": "Students discover how much of the Atlantic Forest is left, and play a food web game that shows why connected habitat matters.",
+   "steps": [
+    {"time": "5 min", "h": "Hook: a monkey in hiding", "body": "Show the cover photo. <span class=\"say\">\"For centuries scientists only knew this golden monkey from old descriptions. It was rediscovered in the wild in 2006. Where do you think it was hiding, and why was it so hard to find?\"</span> Collect a few guesses."},
+    {"time": "15 min", "h": "Then and now (Worksheet 1)", "body": "Explain that the Atlantic Forest once ran along most of Brazil's coast and into Paraguay and Argentina. Each student's 100-square grid stands for the original forest. Today only about a quarter is left, so students color 24 squares green, in small separate clusters, not one block. Discuss questions 1 to 3 in pairs."},
+    {"time": "25 min", "h": "Who eats whom? (Worksheet 2)", "body": "Cut out the cards and give one to each student (double up in big classes). Stand in a circle. The Sun starts with the yarn and passes it to something that depends on it, and so on, until everyone is connected. Then announce: <span class=\"say\">\"Farmland has cleared the fruit trees.\"</span> The fruit tree lets go; anyone who feels the string go slack sits down. Ask what happened to the blond capuchin and the toucans. Finally, add a <b>new tree corridor</b> card and reconnect. Ask: what did the corridor change?"},
+    {"time": "5 min", "h": "Exit ticket", "body": "Each student writes one sentence: <i>Why does it matter if forest patches are not connected?</i>"}
+   ]},
+  {"h": "Lesson 2: Tree math and a corridor plan", "intro": "Students learn how trees store carbon, estimate their class's driving emissions, and design a corridor to reconnect two fragments.",
+   "steps": [
+    {"time": "5 min", "h": "Recap", "body": "Ask two students to read out their exit tickets from Lesson 1."},
+    {"time": "10 min", "h": "How trees store carbon", "body": "Trees take in carbon dioxide from the air, water from the soil and energy from sunlight, and turn them into sugar to build wood, roots and leaves (photosynthesis). <span class=\"say\">\"Scientists measured that one native Atlantic Forest tree stores about 140 kg of CO₂ in its first 20 years. That's about the weight of two adults.\"</span>"},
+    {"time": "15 min", "h": "Tree math (Worksheet 3)", "body": "Students estimate how many miles their family drives each week for school trips, add up the class total and follow the steps to find how many trees would absorb that much CO₂ in 20 years. Work through the example on the board first."},
+    {"time": "15 min", "h": "Design a corridor (Worksheet 4)", "body": "In pairs, students draw a corridor of new trees that connects the two forest patches on the map, then answer the questions. Encourage them to think about the river, the village and the farmers who use the land."},
+    {"time": "5 min", "h": "Share and reflect", "body": "Two or three pairs present their corridor. Close with: <span class=\"say\">\"Cutting pollution comes first, and trees help balance what's left. What is one thing our class could do?\"</span>"}
+   ]}
+ ],
+ "ws1_title": "Worksheet 1 · Then and now",
+ "ws1_h": "How much forest is left?",
+ "ws1_p1": "The 100 squares below stand for all of the Atlantic Forest as it was about 500 years ago. Today only about 24% is left. Color 24 squares green, in small groups spread across the grid, to show what remains.",
+ "ws1_p2": "Now imagine a family of blond capuchin monkeys lives in one of your green groups.",
+ "ws1_q": [
+  "Can the monkeys reach the other green groups without leaving the forest? What might stop them?",
+  "Why could it be a problem for a small group of monkeys to be cut off from the others?",
+  "Color in a path of new squares that would connect two of your green groups. How many squares did you need?"
+ ],
+ "ws2_title": "Worksheet 2 · Food web cards",
+ "ws2_h": "Who eats whom?",
+ "ws2_p": "Cut out the cards. Each player holds one card and passes the yarn to something that depends on them.",
+ "cards": [
+  ["Sun", "Gives energy to every plant in the forest."],
+  ["Rain", "Waters the trees and fills the rivers."],
+  ["Fruit tree", "Grows fruit eaten by monkeys, birds and insects."],
+  ["Flowering tree", "Feeds bees and butterflies with nectar."],
+  ["Bee", "Carries pollen so trees can make fruit and seeds."],
+  ["Caterpillar", "Eats leaves; food for birds, lizards and monkeys."],
+  ["Blond capuchin", "Eats fruit, seeds and insects. Spreads seeds, so new trees grow."],
+  ["Toucan", "Eats fruit and spreads seeds far across the forest."],
+  ["Lizard", "Eats insects; food for hawks and snakes."],
+  ["Hawk", "Hunts lizards, snakes and small birds."],
+  ["Fungi", "Break down fallen leaves and wood into soil."],
+  ["New tree corridor", "Play this card last: it reconnects separated patches of forest."]
+ ],
+ "ws3_title": "Worksheet 3 · Tree math",
+ "ws3_h": "How many trees would balance our school trips?",
+ "ws3_fact": "<b>Facts you need:</b> a typical car gives off about <b>0.4 kg of CO₂ per mile</b>. One native Atlantic Forest tree takes in about <b>140 kg of CO₂</b> in its first 20 years. A school year has about <b>36 weeks</b>.",
+ "ws3_p": "Example: a class of 25 students. Each family drives 10 miles a week for school. 25 × 10 = 250 miles a week. 250 × 36 = 9,000 miles a year. 9,000 × 0.4 = 3,600 kg of CO₂. 3,600 ÷ 140 = 25.7, so about <b>26 trees</b>.",
+ "ws3_col1": "Step",
+ "ws3_col2": "Our class",
+ "ws3_rows": [
+  ["A. How many students are in our class?", ""],
+  ["B. About how many miles does a family drive each week for school? (Use the class average.)", ""],
+  ["C. Miles per week for the whole class (A × B)", ""],
+  ["D. Miles per school year (C × 36)", ""],
+  ["E. Kilograms of CO₂ (D × 0.4)", ""],
+  ["F. Trees needed (E ÷ 140, rounded up)", ""]
+ ],
+ "ws3_q": [
+  "If half the class walked, biked or shared rides instead, how many trees would we need?",
+  "Trees take 20 years to absorb that much CO₂. Why is it still important to cut emissions first?"
+ ],
+ "ws4_title": "Worksheet 4 · Design a corridor",
+ "ws4_h": "Reconnect the forest",
+ "ws4_p": "Two patches of forest are separated by farmland. A family of blond capuchins lives in the top-left patch. Draw a corridor of new trees (at least 2 squares wide) to connect the two patches. Each square needs about 25 native trees.",
+ "lg_forest": "Forest", "lg_river": "River", "lg_village": "Village", "lg_farm": "Farmland",
+ "ws4_q": [
+  "How many squares does your corridor use? How many trees is that?",
+  "Why did you choose this route? Did you follow the river? Why might that help?",
+  "Farmers use this land. What could you do so the corridor works for them too?"
+ ],
+ "key_h": "Answer key and teacher notes",
+ "key": [
+  ["Worksheet 1", "24 squares colored, in separate clusters. Monkeys usually can't cross open farmland or roads safely: they risk predators, dogs, traffic and hunger. Small isolated groups have fewer mates, which leads to inbreeding and less resilience to disease. Corridor answers will vary; look for a continuous path."],
+  ["Worksheet 2", "There is no single correct web. Good links: Sun → trees; rain → trees; trees → caterpillars, bees, monkeys, toucans; caterpillars → lizards, monkeys; lizards → hawks; everything → fungi → soil → trees. When the fruit trees go, the monkeys, toucans and insects that rely on them lose food, and seed spreading slows, so fewer new trees grow. The corridor card restores links between patches."],
+  ["Worksheet 3", "Answers depend on your class. Check the order of operations, and that students round the number of trees up. Question 1: roughly half the trees. Question 2: trees grow slowly and the CO₂ is released now, so reducing emissions has an effect right away."],
+  ["Worksheet 4", "Shortest routes cross about 5 to 7 squares, 2 wide (10 to 14 squares, so 250 to 350 trees). Routes along the river make sense: riverbanks are often protected land, and trees there also keep the water clean and the banks from eroding. Ideas for farmers: fruit trees or shade trees they can use, payment for planting, planting on land that is too steep or wet to farm."],
+  ["Going further", "Try the free tree calculator at rapidreforest.com/tree-calculator with your class, or adapt Worksheet 3 for flights or home electricity."]
+ ],
+ "facts_h": "Fact sheet: the Atlantic Forest and the blond capuchin",
+ "cap1": "Farmland next to a forest fragment in Mamanguape, Paraíba, before planting.",
+ "cap2": "A blond capuchin eating fruit. Capuchins spread seeds as they move through the forest.",
+ "facts": [
+  ["The Atlantic Forest", "A tropical forest along Brazil's Atlantic coast that also reaches into Paraguay and Argentina. Centuries of clearing for farms and cities have left about a quarter of its original cover, mostly in small patches (Atlas da Mata Atlântica, INPE and SOS Mata Atlântica, 2026). It is still home to thousands of plants and animals found nowhere else."],
+  ["The blond capuchin", "A golden-furred monkey that lives only in the coastal Atlantic Forest of northeastern Brazil. It is endangered. For centuries it was known only from old descriptions, until it was rediscovered in the wild in 2006. It eats fruit, seeds and insects, and helps the forest regrow by spreading seeds."],
+  ["What Rapid Reforest is doing", "In Mamanguape, Paraíba, we are planting 80,000 native trees between forest fragments to create corridors for the blond capuchin. The project is run with the Paraíba State Secretariat for Environment and Sustainability (SEMAS-PB) and Indigenous, Quilombola and local communities who plant and care for the trees."]
+ ],
+ "outro": "Share your class's corridor designs or photos with us at contact@rapidreforest.com. We'd love to see them. This lesson plan is free to copy and share for classroom and home use."
+}

@@ -1,0 +1,153 @@
+<section class="hero shade-left">
+  <img class="bg" src="img/stock-seedling-hands.jpg" alt="{{hero_alt}}">
+  <div class="wrap">
+    <h1>{{hero_h1}}</h1>
+    <p class="lede">{{hero_lede}}</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#order">{{btn_order}}</a>
+      <a class="btn btn-ghost" href="#card">{{btn_card}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap">
+    <div class="intro"><h2>{{how_h2}}</h2></div>
+    <ol class="steps">
+      <li><h3>{{s1_h}}</h3><p>{{s1_p}}</p></li>
+      <li><h3>{{s2_h}}</h3><p>{{s2_p}}</p></li>
+      <li><h3>{{s3_h}}</h3><p>{{s3_p}}</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="card">
+  <div class="wrap split">
+    <div class="ecard" aria-label="{{card_label}}">
+      <img src="img/capuchin-fruit.jpg" alt="" loading="lazy">
+      <div class="ecard-body">
+        <p class="ecard-to">{{card_to}}</p>
+        <p class="ecard-msg">{{card_msg}}</p>
+        <p class="ecard-meta">{{card_meta}}</p>
+        <p class="ecard-from">{{card_from}}</p>
+      </div>
+    </div>
+    <div>
+      <h2>{{rec_h2}}</h2>
+      <p>{{rec_p}}</p>
+      <ul class="checks">
+        <li>{{rec_1}}</li>
+        <li>{{rec_2}}</li>
+        <li>{{rec_3}}</li>
+      </ul>
+      <h3 class="mt">{{co_h3}}</h3>
+      <ul class="checks">
+        <li>{{co_1}}</li>
+        <li>{{co_2}}</li>
+        <li>{{co_3}}</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="wrap">
+    <div class="intro">
+      <h2>{{price_h2}}</h2>
+      <p>{{price_p}}</p>
+    </div>
+    <div class="calc" data-price="{{price_num}}" data-locale="{{locale}}" data-currency="{{currency}}">
+      <div class="calc-in">
+        <div>
+          <label for="calc-people">{{calc_people}}</label>
+          <input id="calc-people" type="number" min="1" value="50" inputmode="numeric">
+        </div>
+        <div>
+          <label for="calc-trees">{{calc_trees}}</label>
+          <select id="calc-trees">
+            <option value="1">{{opt_1}}</option>
+            <option value="3">{{opt_3}}</option>
+            <option value="5" selected>{{opt_5}}</option>
+            <option value="10">{{opt_10}}</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-out" aria-live="polite">
+        <p><strong id="calc-total-trees">250</strong> {{calc_trees_label}}</p>
+        <p class="calc-price"><strong id="calc-total">{{calc_total_default}}</strong> {{calc_total_label}}</p>
+        <a class="btn btn-dark" href="#order" id="calc-cta">{{btn_order}}</a>
+      </div>
+    </div>
+    <p class="hint">{{price_note}}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split flip">
+    <img src="img/greenhouse.jpg" alt="{{why_alt}}" loading="lazy">
+    <div>
+      <h2>{{why_h2}}</h2>
+      <ul class="checks">
+        <li>{{why_1}}</li>
+        <li>{{why_2}}</li>
+        <li>{{why_3}}</li>
+        <li>{{why_4}}</li>
+      </ul>
+      <a class="more" href="blond-capuchin-monkey.html">{{why_link}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="order">
+  <div class="wrap two-col">
+    <div>
+      <h2>{{form_h2}}</h2>
+      <p>{{form_p}}</p>
+      <div class="fact"><p>{{deadline}}</p></div>
+    </div>
+    <form class="form" name="gifts" method="POST" action="gift-thanks.html" data-netlify="true" netlify-honeypot="company_site">
+      <input type="hidden" name="form-name" value="gifts">
+      <p class="hidden"><label>Leave empty <input name="company_site"></label></p>
+      <div class="row">
+        <div><label for="g-name">{{f_name}}</label><input id="g-name" name="name" autocomplete="name" required></div>
+        <div><label for="g-company">{{f_company}}</label><input id="g-company" name="company" autocomplete="organization" required></div>
+      </div>
+      <div class="row">
+        <div><label for="g-email">{{f_email}}</label><input id="g-email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="g-phone">{{f_phone}}</label><input id="g-phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="g-people">{{f_people}}</label><input id="g-people" name="recipients" type="number" min="1" required></div>
+        <div>
+          <label for="g-trees">{{f_trees}}</label>
+          <select id="g-trees" name="trees_per_recipient">
+            <option value="1">{{opt_1}}</option><option value="3">{{opt_3}}</option><option value="5" selected>{{opt_5}}</option><option value="10">{{opt_10}}</option><option value="other">{{opt_other}}</option>
+          </select>
+        </div>
+      </div>
+      <div><label for="g-date">{{f_date}}</label><input id="g-date" name="send_date" type="date"></div>
+      <div>
+        <label for="g-msg">{{f_msg}}</label>
+        <textarea id="g-msg" name="message"></textarea>
+        <p class="hint">{{f_hint}}</p>
+      </div>
+      <div><button class="btn btn-dark" type="submit">{{f_submit}}</button></div>
+    </form>
+  </div>
+</section>
+
+<script>
+(()=>{
+  const c=document.querySelector('.calc'), price=+c.dataset.price;
+  const fmt=new Intl.NumberFormat(c.dataset.locale,{style:'currency',currency:c.dataset.currency,maximumFractionDigits:0});
+  const num=new Intl.NumberFormat(c.dataset.locale);
+  const p=document.getElementById('calc-people'), t=document.getElementById('calc-trees');
+  const upd=()=>{const n=Math.max(1,parseInt(p.value)||1), k=+t.value;
+    document.getElementById('calc-total-trees').textContent=num.format(n*k);
+    document.getElementById('calc-total').textContent=fmt.format(n*k*price);};
+  p.addEventListener('input',upd); t.addEventListener('change',upd); upd();
+  document.getElementById('calc-cta').addEventListener('click',()=>{
+    document.getElementById('g-people').value=Math.max(1,parseInt(p.value)||1);
+    document.getElementById('g-trees').value=t.value;});
+})();
+</script>

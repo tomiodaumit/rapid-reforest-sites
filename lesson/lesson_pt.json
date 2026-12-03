@@ -1,0 +1,131 @@
+{
+ "html_lang": "pt-BR",
+ "page_size": "A4",
+ "pdf_name": "detetives-da-floresta-plano-de-aula.pdf",
+ "footer": "Detetives da Floresta · Plano de aula gratuito da Rapid Reforest",
+ "name_line": "Nome: ______________________  Data: ________",
+ "kicker": "Plano de aula gratuito · 10 a 14 anos",
+ "title": "Detetives da Floresta: a Mata Atlântica e o macaco-prego-dourado",
+ "subtitle": "Duas aulas prontas sobre ecossistemas, cadeias alimentares e carbono das árvores, com um dos macacos mais raros do Brasil e um projeto real de restauração.",
+ "meta": [["Idade", "10 a 14 anos (5º ao 9º ano)"], ["Duração", "Duas aulas de 50 minutos"], ["Disciplinas", "Ciências, geografia, matemática"]],
+ "ov_h": "Guia do professor",
+ "big_idea_k": "Ideia central:",
+ "big_idea": "Quando uma floresta é cortada em pedaços separados, os animais ficam ilhados. Plantar árvores nativas nos espaços vazios pode religar a floresta, reunir a fauna e tirar gás carbônico do ar.",
+ "goals_h": "Objetivos de aprendizagem",
+ "goals": [
+  "Descrever a Mata Atlântica e quanto dela ainda resta.",
+  "Explicar como uma teia alimentar liga os seres vivos e o que acontece quando o habitat é fragmentado.",
+  "Usar razão e proporção para estimar quantas árvores absorvem uma quantidade de gás carbônico (CO₂).",
+  "Planejar e justificar um corredor para religar dois fragmentos de floresta."
+ ],
+ "std_h": "BNCC",
+ "standards": [
+  "EF07CI07: caracterizar os principais ecossistemas brasileiros, relacionando suas características à flora e à fauna",
+  "Matemática: razão, proporção e operações com números naturais e decimais",
+  "Geografia: transformação das paisagens e uso da terra"
+ ],
+ "mat_h": "Materiais",
+ "materials": [
+  "Atividades 1 a 4 (uma cópia por aluno; Atividade 2, um jogo por grupo)",
+  "Tesoura e lápis de cor (verde e azul)",
+  "Um rolo de barbante ou lã",
+  "Opcional: projetor para mostrar as fotos deste material"
+ ],
+ "vocab_h": "Palavras-chave",
+ "vocab": [
+  ["Habitat", "o lugar onde um animal ou planta vive naturalmente"],
+  ["Espécie nativa", "planta ou animal que pertence naturalmente a um lugar"],
+  ["Fragmentação", "quando um habitat grande é dividido em pedaços pequenos e separados"],
+  ["Corredor ecológico", "faixa de habitat que liga dois fragmentos"],
+  ["Teia alimentar", "todas as relações de alimentação entre os seres vivos de um ecossistema"],
+  ["Gás carbônico (CO₂)", "gás que retém calor na atmosfera; as árvores o absorvem para crescer"],
+  ["Ameaçado de extinção", "com alto risco de desaparecer da natureza"]
+ ],
+ "lessons": [
+  {"h": "Aula 1: Detetives da floresta", "intro": "A turma descobre quanto resta da Mata Atlântica e participa de um jogo de teia alimentar que mostra por que um habitat conectado é importante.",
+   "steps": [
+    {"time": "5 min", "h": "Abertura: um macaco escondido", "body": "Mostre a foto da capa. <span class=\"say\">\"Durante séculos, os cientistas só conheciam este macaco dourado por descrições antigas. Ele foi redescoberto na natureza em 2006. Onde vocês acham que ele estava escondido, e por que foi tão difícil encontrá-lo?\"</span> Ouça alguns palpites."},
+    {"time": "15 min", "h": "Antes e agora (Atividade 1)", "body": "Explique que a Mata Atlântica cobria boa parte do litoral do Brasil e chegava ao Paraguai e à Argentina. A grade de 100 quadrados representa a floresta original. Hoje resta cerca de um quarto, então cada aluno pinta 24 quadrados de verde, em grupinhos separados, e não num bloco só. Discutam as perguntas 1 a 3 em duplas."},
+    {"time": "25 min", "h": "Quem come quem? (Atividade 2)", "body": "Recorte as cartas e entregue uma para cada aluno (em turmas grandes, uma por dupla). Façam uma roda. O Sol começa com o barbante e passa para algo que depende dele, e assim por diante, até todos estarem ligados. Então anuncie: <span class=\"say\">\"Uma plantação derrubou as árvores frutíferas.\"</span> A árvore frutífera solta o barbante; quem sentir o fio afrouxar se senta. Pergunte o que aconteceu com o macaco-prego-dourado e o tucano. Por fim, entre a carta <b>Corredor de árvores novas</b> e religue a teia. Pergunte: o que o corredor mudou?"},
+    {"time": "5 min", "h": "Bilhete de saída", "body": "Cada aluno escreve uma frase: <i>Por que importa se os fragmentos de floresta não estão conectados?</i>"}
+   ]},
+  {"h": "Aula 2: Matemática das árvores e um corredor", "intro": "A turma entende como as árvores guardam carbono, estima as emissões dos deslocamentos de carro e planeja um corredor para religar dois fragmentos.",
+   "steps": [
+    {"time": "5 min", "h": "Retomada", "body": "Peça a dois alunos que leiam seus bilhetes de saída da Aula 1."},
+    {"time": "10 min", "h": "Como as árvores guardam carbono", "body": "As árvores absorvem gás carbônico do ar, água do solo e energia do sol, e transformam tudo em açúcar para formar madeira, raízes e folhas (fotossíntese). <span class=\"say\">\"Pesquisadores mediram que uma árvore nativa da Mata Atlântica guarda cerca de 140 kg de CO₂ nos primeiros 20 anos. É mais ou menos o peso de duas pessoas adultas.\"</span>"},
+    {"time": "15 min", "h": "Matemática das árvores (Atividade 3)", "body": "Os alunos estimam quantos quilômetros a família roda por semana para levá-los à escola, somam o total da turma e seguem os passos para descobrir quantas árvores absorveriam esse CO₂ em 20 anos. Resolva o exemplo no quadro primeiro."},
+    {"time": "15 min", "h": "Planeje um corredor (Atividade 4)", "body": "Em duplas, os alunos desenham um corredor de árvores novas ligando os dois fragmentos do mapa e respondem às perguntas. Incentive a turma a pensar no rio, na vila e nos agricultores que usam a terra."},
+    {"time": "5 min", "h": "Compartilhar e refletir", "body": "Duas ou três duplas apresentam o corredor. Feche com: <span class=\"say\">\"Reduzir a poluição vem primeiro, e as árvores ajudam a compensar o que sobra. O que a nossa turma poderia fazer?\"</span>"}
+   ]}
+ ],
+ "ws1_title": "Atividade 1 · Antes e agora",
+ "ws1_h": "Quanto resta da floresta?",
+ "ws1_p1": "Os 100 quadrados abaixo representam toda a Mata Atlântica como era há cerca de 500 anos. Hoje resta cerca de 24%. Pinte 24 quadrados de verde, em grupinhos espalhados pela grade, para mostrar o que sobrou.",
+ "ws1_p2": "Agora imagine que uma família de macacos-prego-dourados vive em um dos seus grupinhos verdes.",
+ "ws1_q": [
+  "Os macacos conseguem chegar aos outros grupos verdes sem sair da floresta? O que poderia impedir?",
+  "Por que pode ser um problema um grupo pequeno de macacos ficar isolado dos outros?",
+  "Pinte um caminho de quadrados novos que ligue dois dos seus grupos verdes. Quantos quadrados você precisou?"
+ ],
+ "ws2_title": "Atividade 2 · Cartas da teia alimentar",
+ "ws2_h": "Quem come quem?",
+ "ws2_p": "Recorte as cartas. Cada jogador segura uma carta e passa o barbante para algo que depende dele.",
+ "cards": [
+  ["Sol", "Dá energia para todas as plantas da floresta."],
+  ["Chuva", "Rega as árvores e enche os rios."],
+  ["Árvore frutífera", "Dá frutos que alimentam macacos, aves e insetos."],
+  ["Árvore com flores", "Alimenta abelhas e borboletas com néctar."],
+  ["Abelha", "Leva o pólen para as árvores formarem frutos e sementes."],
+  ["Lagarta", "Come folhas; é alimento de aves, lagartos e macacos."],
+  ["Macaco-prego-dourado", "Come frutos, sementes e insetos. Espalha sementes e ajuda árvores novas a nascer."],
+  ["Tucano", "Come frutos e espalha sementes para longe."],
+  ["Lagarto", "Come insetos; é alimento de gaviões e cobras."],
+  ["Gavião", "Caça lagartos, cobras e aves pequenas."],
+  ["Fungos", "Decompõem folhas e madeira caídas e formam solo."],
+  ["Corredor de árvores novas", "Jogue esta carta por último: ela religa fragmentos separados de floresta."]
+ ],
+ "ws3_title": "Atividade 3 · Matemática das árvores",
+ "ws3_h": "Quantas árvores compensam nossos trajetos até a escola?",
+ "ws3_fact": "<b>Dados:</b> um carro médio a gasolina emite cerca de <b>0,13 kg de CO₂ por km</b>. Uma árvore nativa da Mata Atlântica absorve cerca de <b>140 kg de CO₂</b> nos primeiros 20 anos. O ano letivo tem cerca de <b>40 semanas</b>.",
+ "ws3_p": "Exemplo: uma turma de 25 alunos. Cada família roda 15 km por semana por causa da escola. 25 × 15 = 375 km por semana. 375 × 40 = 15.000 km por ano. 15.000 × 0,13 = 1.950 kg de CO₂. 1.950 ÷ 140 = 13,9, ou seja, cerca de <b>14 árvores</b>.",
+ "ws3_col1": "Passo",
+ "ws3_col2": "Nossa turma",
+ "ws3_rows": [
+  ["A. Quantos alunos tem a nossa turma?", ""],
+  ["B. Quantos km uma família roda por semana por causa da escola? (Use a média da turma.)", ""],
+  ["C. Km por semana da turma toda (A × B)", ""],
+  ["D. Km por ano letivo (C × 40)", ""],
+  ["E. Quilos de CO₂ (D × 0,13)", ""],
+  ["F. Árvores necessárias (E ÷ 140, arredondando para cima)", ""]
+ ],
+ "ws3_q": [
+  "Se metade da turma fosse a pé, de bicicleta, de ônibus ou de carona, de quantas árvores precisaríamos?",
+  "As árvores levam 20 anos para absorver esse CO₂. Por que ainda é importante reduzir as emissões primeiro?"
+ ],
+ "ws4_title": "Atividade 4 · Planeje um corredor",
+ "ws4_h": "Religue a floresta",
+ "ws4_p": "Dois fragmentos de floresta estão separados por áreas de plantio. Uma família de macacos-prego-dourados vive no fragmento de cima, à esquerda. Desenhe um corredor de árvores novas (com pelo menos 2 quadrados de largura) ligando os dois fragmentos. Cada quadrado precisa de cerca de 25 árvores nativas.",
+ "lg_forest": "Floresta", "lg_river": "Rio", "lg_village": "Vila", "lg_farm": "Plantação",
+ "ws4_q": [
+  "Quantos quadrados o seu corredor usa? Quantas árvores são?",
+  "Por que você escolheu esse caminho? Seguiu o rio? Por que isso pode ajudar?",
+  "Agricultores usam essa terra. O que fazer para o corredor ser bom para eles também?"
+ ],
+ "key_h": "Gabarito e notas para o professor",
+ "key": [
+  ["Atividade 1", "24 quadrados pintados, em grupos separados. Os macacos geralmente não atravessam plantações ou estradas com segurança: correm risco de predadores, cães, atropelamento e fome. Grupos pequenos e isolados têm menos parceiros para reprodução, o que leva à endogamia e a menos resistência a doenças. As respostas sobre o corredor variam; procure um caminho contínuo."],
+  ["Atividade 2", "Não há uma única teia correta. Boas ligações: Sol → árvores; chuva → árvores; árvores → lagartas, abelhas, macacos, tucanos; lagartas → lagartos, macacos; lagartos → gaviões; tudo → fungos → solo → árvores. Sem as árvores frutíferas, macacos, tucanos e insetos perdem alimento, e a dispersão de sementes diminui, então nascem menos árvores novas. A carta do corredor refaz as ligações entre os fragmentos."],
+  ["Atividade 3", "As respostas dependem da turma. Confira a ordem das operações e se os alunos arredondaram o número de árvores para cima. Pergunta 1: mais ou menos metade das árvores. Pergunta 2: as árvores crescem devagar e o CO₂ é emitido agora, então reduzir emissões tem efeito imediato."],
+  ["Atividade 4", "Os caminhos mais curtos cruzam cerca de 5 a 7 quadrados, com 2 de largura (10 a 14 quadrados, ou seja, 250 a 350 árvores). Seguir o rio faz sentido: as margens costumam ser Áreas de Preservação Permanente, e as árvores ali protegem a água e evitam erosão. Ideias para os agricultores: árvores frutíferas ou de sombra que eles possam usar, pagamento pelo plantio, plantar em terrenos íngremes ou alagados demais para cultivo."],
+  ["Para ir além", "Use a calculadora gratuita em rapidreforest.com.br/calculadora-de-arvores com a turma, ou adapte a Atividade 3 para viagens de avião ou energia elétrica."]
+ ],
+ "facts_h": "Ficha: a Mata Atlântica e o macaco-prego-dourado",
+ "cap1": "Área de plantio ao lado de um fragmento de mata em Mamanguape, Paraíba, antes do plantio.",
+ "cap2": "Um macaco-prego-dourado comendo um fruto. Os macacos-prego espalham sementes enquanto andam pela floresta.",
+ "facts": [
+  ["A Mata Atlântica", "Floresta tropical ao longo do litoral atlântico do Brasil, que também chega ao Paraguai e à Argentina. Séculos de desmatamento para lavouras e cidades deixaram cerca de um quarto da cobertura original, principalmente em fragmentos pequenos (Atlas da Mata Atlântica, INPE e SOS Mata Atlântica, 2026). Ela ainda abriga milhares de plantas e animais que não existem em nenhum outro lugar."],
+  ["O macaco-prego-dourado", "Macaco de pelo dourado que vive apenas na Mata Atlântica costeira do Nordeste do Brasil. Está ameaçado de extinção. Durante séculos foi conhecido só por descrições antigas, até ser redescoberto na natureza em 2006. Come frutos, sementes e insetos, e ajuda a floresta a se regenerar espalhando sementes."],
+  ["O que a Rapid Reforest está fazendo", "Em Mamanguape, na Paraíba, estamos plantando 80 mil árvores nativas entre fragmentos de mata para criar corredores para o macaco-prego-dourado. O projeto é feito com a Secretaria de Estado do Meio Ambiente e Sustentabilidade da Paraíba (SEMAS-PB) e com comunidades indígenas, quilombolas e locais, que plantam e cuidam das árvores."]
+ ],
+ "outro": "Compartilhe os corredores ou fotos da sua turma com a gente em contact@rapidreforest.com. Vamos adorar ver. Este plano de aula pode ser copiado e compartilhado livremente para uso em sala e em casa."
+}

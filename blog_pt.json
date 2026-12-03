@@ -1,0 +1,105 @@
+{
+ "nav_label": "Blog",
+ "index": {
+  "slug": "blog",
+  "title": "Blog Rapid Reforest: Mata Atlântica e animais",
+  "desc": "Artigos sobre a Mata Atlântica, seus animais e árvores, o desmatamento e como o reflorestamento reconecta a floresta.",
+  "h1": "Blog",
+  "lede": "Histórias da Mata Atlântica: os animais, as árvores e o trabalho de reconectar a floresta.",
+  "hero": "forest-walk.jpg",
+  "read_more": "Ler artigo",
+  "min": "min de leitura",
+  "alt": "blog"
+ },
+ "labels": {
+  "published": "Publicado em",
+  "reading": "min de leitura",
+  "sources": "Fontes",
+  "related": "Leia também",
+  "back": "Todos os artigos",
+  "photos": "Fotos"
+ },
+ "posts": [
+  {
+   "slug": "mata-atlantica",
+   "title": "Mata Atlântica: características, animais e quanto resta",
+   "desc": "O que é a Mata Atlântica, onde fica, seus animais e árvores, quanto resta da floresta e como recuperá-la. Dados atualizados do Atlas da Mata Atlântica.",
+   "h1": "Mata Atlântica: o que é, animais e quanto resta",
+   "lede": "Um dos biomas mais ricos do planeta, onde vive mais da metade dos brasileiros, e um dos mais ameaçados.",
+   "hero": "mamanguape-aerial.jpg",
+   "hero_alt": "Vista aérea de fragmentos de Mata Atlântica em Mamanguape, Paraíba",
+   "date": "2026-12-02",
+   "date_label": "2 de dezembro de 2026",
+   "excerpt": "Onde fica, quais animais e árvores vivem nela, quanto resta e por que reconectar os fragmentos é o caminho para recuperá-la.",
+   "sources": [
+    [
+     "Atlas da Mata Atlântica registra menor índice histórico de desmatamento (INPE, 2026)",
+     "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/atlas-da-mata-atlantica-registra-menor-indice-historico-de-desmatamento-em-40-anos-de-monitoramento"
+    ],
+    [
+     "Bioma mais devastado, Mata Atlântica luta para manter biodiversidade (Agência Senado, 2024)",
+     "https://www12.senado.leg.br/noticias/infomaterias/2024/01/bioma-mais-devastado-mata-atlantica-luta-para-manter-biodiversidade"
+    ],
+    [
+     "Estimativa da população brasileira que vive no bioma Mata Atlântica (Anais da Academia Brasileira de Ciências)",
+     "https://www.scielo.br/j/aabc/a/8G9fDxWtm8d4B6tXxKCbN7x/?lang=en"
+    ]
+   ],
+   "alt": "atlantic-forest"
+  },
+  {
+   "slug": "mico-leao-dourado",
+   "title": "Mico-leão-dourado: onde vive, o que come e como foi salvo",
+   "desc": "Tudo sobre o mico-leão-dourado: onde vive, alimentação, por que quase foi extinto e como corredores de floresta ajudaram a população a voltar a crescer.",
+   "h1": "Mico-leão-dourado: o macaco que a Mata Atlântica quase perdeu",
+   "lede": "Nos anos 1970 restavam cerca de 200. Hoje são cerca de 4.800. A diferença foi reconectar a floresta.",
+   "hero": "stock-misty-forest.jpg",
+   "hero_alt": "Mata Atlântica coberta de neblina",
+   "date": "2026-12-02",
+   "date_label": "2 de dezembro de 2026",
+   "excerpt": "Onde vive, o que come, por que quase foi extinto e o que a recuperação dele ensina sobre corredores de floresta.",
+   "sources": [
+    [
+     "Ficha da espécie Leontopithecus rosalia (ICMBio)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/mico-leao-dourado/ficha-leontopithecus-rosalia.pdf"
+    ],
+    [
+     "Population census shows 31% increase in wild golden lion tamarins (Save the Golden Lion Tamarin)",
+     "https://www.savetheliontamarin.org/news/population-census-shows-31-increase-in-wild-glts"
+    ],
+    [
+     "Viaduto vegetado para mico-leão-dourado é concluído no Rio de Janeiro (Jornal do Brasil, 2020)",
+     "https://www.jb.com.br/pais/ecologia/2020/08/1024960-viaduto-vegetado-para-mico-leao-dourado-e-concluido-no-rio-de-janeiro.html"
+    ]
+   ],
+   "alt": "golden-lion-tamarin"
+  },
+  {
+   "slug": "tucano",
+   "title": "Tucano: tipos, o que come e por que é importante",
+   "desc": "Conheça os tucanos do Brasil, para que serve o bico, o que comem e por que eles são essenciais para espalhar as sementes das árvores da Mata Atlântica.",
+   "h1": "Tucano: o jardineiro da Mata Atlântica",
+   "lede": "O bico enorme não é só enfeite. É com ele que o tucano espalha as sementes grandes que fazem a floresta crescer.",
+   "hero": "hero-forest.jpg",
+   "hero_alt": "Copa de árvores da Mata Atlântica",
+   "date": "2026-12-02",
+   "date_label": "2 de dezembro de 2026",
+   "excerpt": "Quais tucanos existem no Brasil, para que serve o bico e por que a floresta muda quando eles desaparecem.",
+   "sources": [
+    [
+     "Escassez de aves pode afetar evolução de plantas (Revista Pesquisa FAPESP, sobre Galetti et al., Science, 2013)",
+     "https://revistapesquisa.fapesp.br/escassez-de-aves-pode-afetar-evolucao-de-plantas/"
+    ],
+    [
+     "Tucano-de-bico-verde (Prefeitura de São Paulo, Secretaria do Verde e do Meio Ambiente)",
+     "https://prefeitura.sp.gov.br/web/meio_ambiente/w/servicos/fauna/especies_da_cidade/11287"
+    ],
+    [
+     "Tattersall et al. Heat exchange from the toucan bill reveals a controllable vascular thermal radiator (Science, 2009)",
+     "https://doi.org/10.1126/science.1175553"
+    ]
+   ],
+   "alt": "toucan"
+  }
+ ]
+}
