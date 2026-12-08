@@ -4,6 +4,8 @@ This repo holds both Rapid Reforest sites. Netlify publishes them automatically 
 - `en/` → rapidreforest.com (Netlify project peppy-dusk-155c65)
 - `pt/` → rapidreforest.com.br (Netlify project stupendous-genie-e03761)
 
+**Keep this repo public.** The Rapid Reforest Netlify team is on a plan that only builds commits from its one verified Git contributor on *private* repos. Commits made by Claude (author `Claude <noreply@anthropic.com>`) were blocked with "Unrecognized Git contributor" while the repo was private (8 Dec 2026), so the post never went live. The repo was made public on 8 Dec 2026 to fix this. If it is ever made private again, scheduled posts will stop deploying unless the team upgrades to Pro.
+
 Generator: `python3 build.py en` and `python3 build.py pt`, then `cp en_redirects en/_redirects` and `cp pt_redirects pt/_redirects`. Requires Python 3 + Pillow.
 
 ## Each run: one topic, published as an EN + PT pair
