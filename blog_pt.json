@@ -21,6 +21,55 @@
  },
  "posts": [
   {
+   "slug": "onca-pintada",
+   "alt": "jaguar",
+   "title": "Onça-pintada: onde vive, o que come e risco de extinção",
+   "desc": "Onça-pintada: onde vive, o que come, quanto pesa e por que está ameaçada. Na Mata Atlântica restam menos de 300. Veja como os corredores ajudam.",
+   "h1": "Onça-pintada: onde vive, o que come e por que está ameaçada",
+   "lede": "O maior felino das Américas está no topo da cadeia alimentar, mas na Mata Atlântica restam menos de 300 onças.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_2.jpg/1280px-Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_2.jpg",
+   "hero_alt": "Onça-pintada macho no rio Três Irmãos, Pantanal de Mato Grosso",
+   "date": "2026-12-08",
+   "date_label": "8 de dezembro de 2026",
+   "excerpt": "Tamanho, alimentação, onde vive e por que a onça-pintada quase desapareceu da Mata Atlântica, e como reconectar a floresta ajuda.",
+   "sources": [
+    [
+     "Paviolo et al. A biodiversity hotspot losing its top predator: the challenge of jaguar conservation in the Atlantic Forest (Scientific Reports, 2016)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5111070"
+    ],
+    [
+     "Ficha da espécie Panthera onca (ICMBio, Programa de Manejo Populacional)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/onca-pintada/ficha-panthera-onca.pdf"
+    ],
+    [
+     "Jaguar (IUCN SSC Cat Specialist Group)",
+     "https://www.catsg.org/living-species-jaguar"
+    ],
+    [
+     "Jaguar (Panthera)",
+     "https://www.panthera.org/jaguar"
+    ],
+    [
+     "Where the few jaguars still alive are hiding (Agência FAPESP, 2017)",
+     "https://agencia.fapesp.br/where-the-few-jaguars-still-alive-are-hiding/24840"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Foto de capa: onça-pintada no Pantanal",
+     "author": "Charles J. Sharp",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_2.jpg"
+    },
+    {
+     "what": "Foto: onça-pintada descansando no Pantanal",
+     "author": "Leonardo Ramos",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:On%C3%A7a_do_Pantanal.jpg"
+    }
+   ]
+  },
+  {
    "slug": "mata-atlantica",
    "title": "Mata Atlântica: características, animais e quanto resta",
    "desc": "O que é a Mata Atlântica, onde fica, seus animais e árvores, quanto resta da floresta e como recuperá-la. Dados atualizados do Atlas da Mata Atlântica.",

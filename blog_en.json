@@ -19,6 +19,55 @@
  },
  "posts": [
   {
+   "slug": "jaguar",
+   "alt": "onca-pintada",
+   "title": "Jaguar Facts: Where They Live, Diet and Threats",
+   "desc": "Jaguar facts: where jaguars live, what they eat, how big they get and whether they're endangered, plus why fewer than 300 remain in the Atlantic Forest.",
+   "h1": "Jaguars: facts about the biggest cat in the Americas",
+   "lede": "The jaguar rules the top of the food chain, yet fewer than 300 are left in Brazil's Atlantic Forest.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_2.jpg/1280px-Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_2.jpg",
+   "hero_alt": "Male jaguar at the Three Brothers River in the Pantanal, Mato Grosso, Brazil",
+   "date": "2026-12-08",
+   "date_label": "December 8, 2026",
+   "excerpt": "Size, diet, range and conservation status, and why jaguars have nearly vanished from the Atlantic Forest.",
+   "sources": [
+    [
+     "Paviolo et al. A biodiversity hotspot losing its top predator: the challenge of jaguar conservation in the Atlantic Forest (Scientific Reports, 2016)",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5111070"
+    ],
+    [
+     "Ficha da espécie Panthera onca (ICMBio, Programa de Manejo Populacional)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/programa-de-manejo-populacional/onca-pintada/ficha-panthera-onca.pdf"
+    ],
+    [
+     "Jaguar (IUCN SSC Cat Specialist Group)",
+     "https://www.catsg.org/living-species-jaguar"
+    ],
+    [
+     "Jaguar (Panthera)",
+     "https://www.panthera.org/jaguar"
+    ],
+    [
+     "Where the few jaguars still alive are hiding (Agência FAPESP, 2017)",
+     "https://agencia.fapesp.br/where-the-few-jaguars-still-alive-are-hiding/24840"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Hero photo: jaguar in the Pantanal",
+     "author": "Charles J. Sharp",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_2.jpg"
+    },
+    {
+     "what": "Photo: jaguar resting in the Pantanal",
+     "author": "Leonardo Ramos",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:On%C3%A7a_do_Pantanal.jpg"
+    }
+   ]
+  },
+  {
    "slug": "atlantic-forest",
    "alt": "mata-atlantica",
    "title": "Atlantic Forest Facts: Animals, Location and What's Left",
