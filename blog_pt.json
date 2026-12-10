@@ -21,6 +21,50 @@
  },
  "posts": [
   {
+   "slug": "macaco-prego",
+   "alt": "capuchin-monkey",
+   "title": "Macaco-prego: o que come, onde vive e pode ser domesticado?",
+   "desc": "Macaco-prego: tipos, o que come, como usa ferramentas de pedra e por que não pode ser domesticado. Conheça o macaco-prego-galego, ameaçado no Nordeste.",
+   "h1": "Macaco-prego: o que come, onde vive e por que não é pet",
+   "lede": "Esperto, social e capaz de usar pedras como ferramentas, o macaco-prego tem uma espécie ameaçada que vive só no Nordeste.",
+   "hero": "capuchin-branch.jpg",
+   "hero_alt": "Macaco-prego-galego de pelagem dourada sobre um galho na Mata Atlântica",
+   "date": "2026-12-10",
+   "date_label": "10 de dezembro de 2026",
+   "excerpt": "Tipos, alimentação, uso de ferramentas e por que o macaco-prego não pode ser domesticado, além da situação do macaco-prego-galego.",
+   "sources": [
+    [
+     "Ficha da espécie Sapajus flavius, macaco-prego-galego (ICMBio, Avaliação do Risco de Extinção)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CEBIDAE/ficha_sapajus_flavius.pdf"
+    ],
+    [
+     "Ficha da espécie Sapajus libidinosus (ICMBio, Avaliação do Risco de Extinção)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CEBIDAE/ficha_sapajus_libidinosus.pdf"
+    ],
+    [
+     "Ficha da espécie Sapajus nigritus nigritus (ICMBio, Avaliação do Risco de Extinção)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CEBIDAE/ficha_sapajus_nigritus_nigritus.pdf"
+    ],
+    [
+     "Capuchin monkeys have used stone tools for 3,000 years (National Geographic, 2019)",
+     "https://www.nationalgeographic.com/science/article/capuchin-monkeys-used-stone-tools-3000-years-oldest-outside-africa"
+    ],
+    [
+     "Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), art. 29",
+     "https://planalto.gov.br/ccivil_03/leis/l9605.htm"
+    ],
+    [
+     "Do Capuchin Monkeys Make Good Pets? (WWF)",
+     "https://www.worldwildlife.org/our-work/wildlife/wildlife-crime/responsible-pet-guide/assessed-exotic-species/capuchin-monkey/"
+    ],
+    [
+     "Capuchin monkeys: diet and needs (RSPCA)",
+     "https://rspca.org.uk/adviceandwelfare/pets/other/primates/capuchins"
+    ]
+   ],
+   "credits": []
+  },
+  {
    "slug": "onca-pintada",
    "alt": "jaguar",
    "title": "Onça-pintada: onde vive, o que come e risco de extinção",

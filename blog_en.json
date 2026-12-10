@@ -19,6 +19,54 @@
  },
  "posts": [
   {
+   "slug": "capuchin-monkey",
+   "alt": "macaco-prego",
+   "title": "Capuchin Monkey Facts: Diet, Tool Use and Pet Myths",
+   "desc": "Capuchin monkey facts: what they eat, how they use stone tools, why they make poor pets, and the endangered blond capuchin of Brazil's Atlantic Forest.",
+   "h1": "Capuchin monkeys: facts, diet and why they aren't pets",
+   "lede": "Clever, social and handy with stone tools, capuchins include one endangered species found only in northeastern Brazil.",
+   "hero": "capuchin-branch.jpg",
+   "hero_alt": "Golden-furred blond capuchin monkey standing on a branch in the Atlantic Forest",
+   "date": "2026-12-10",
+   "date_label": "December 10, 2026",
+   "excerpt": "Diet, tool use, family life and the truth about pet capuchins, plus the story of Brazil's endangered blond capuchin.",
+   "sources": [
+    [
+     "Sapajus flavius (blond capuchin) species assessment (ICMBio, in Portuguese)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CEBIDAE/ficha_sapajus_flavius.pdf"
+    ],
+    [
+     "Sapajus libidinosus (bearded capuchin) species assessment (ICMBio, in Portuguese)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CEBIDAE/ficha_sapajus_libidinosus.pdf"
+    ],
+    [
+     "Sapajus nigritus nigritus species assessment (ICMBio, in Portuguese)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/CEBIDAE/ficha_sapajus_nigritus_nigritus.pdf"
+    ],
+    [
+     "Capuchin monkeys have used stone tools for 3,000 years (National Geographic, 2019)",
+     "https://www.nationalgeographic.com/science/article/capuchin-monkeys-used-stone-tools-3000-years-oldest-outside-africa"
+    ],
+    [
+     "Do Capuchin Monkeys Make Good Pets? (WWF)",
+     "https://www.worldwildlife.org/our-work/wildlife/wildlife-crime/responsible-pet-guide/assessed-exotic-species/capuchin-monkey/"
+    ],
+    [
+     "Why primates don't make good pets (WWF)",
+     "https://www.worldwildlife.org/resources/explainers/why-primates-do-not-make-good-pets/"
+    ],
+    [
+     "Keeping capuchin monkeys as pets (RSPCA)",
+     "https://rspca.org.uk/adviceandwelfare/pets/other/primates/capuchins"
+    ],
+    [
+     "Brazil's Environmental Crimes Law, Law 9,605/1998, art. 29 (in Portuguese)",
+     "https://planalto.gov.br/ccivil_03/leis/l9605.htm"
+    ]
+   ],
+   "credits": []
+  },
+  {
    "slug": "jaguar",
    "alt": "onca-pintada",
    "title": "Jaguar Facts: Where They Live, Diet and Threats",
