@@ -19,6 +19,55 @@
  },
  "posts": [
   {
+   "slug": "sloth-facts",
+   "alt": "bicho-preguica",
+   "title": "Sloth Facts: What They Eat and Why They're So Slow",
+   "desc": "Sloth facts: what sloths eat, why they're so slow and why they poop once a week. Meet the maned sloth, a Vulnerable species found only in Brazil.",
+   "h1": "Sloth facts: diet, habitat and why they're so slow",
+   "lede": "Thrifty, slow and home to algae and moths, sloths include one Vulnerable species found only in Brazil's Atlantic Forest.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bradypus_torquatus_47881536.jpg/1280px-Bradypus_torquatus_47881536.jpg",
+   "hero_alt": "Maned sloth (Bradypus torquatus) in a tree in Brazil's Atlantic Forest",
+   "date": "2026-12-15",
+   "date_label": "December 15, 2026",
+   "excerpt": "Diet, slowness, the weekly bathroom trip and the threats facing the maned and brown-throated sloths of Brazil's Atlantic Forest.",
+   "sources": [
+    [
+     "Bradypus torquatus (maned sloth) species assessment (ICMBio, in Portuguese)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_xenathra/pilosa/ficha_bradypus_torquatus.pdf"
+    ],
+    [
+     "Bradypus variegatus (brown-throated sloth) species assessment (ICMBio, in Portuguese)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_xenathra/pilosa/ficha_bradypus_variegartus.pdf"
+    ],
+    [
+     "Five things everyone should know about sloths (University of Wisconsin-Madison, 2017)",
+     "https://news.cals.wisc.edu/2017/07/06/five-things-everyone-should-know-about-sloths"
+    ],
+    [
+     "Why sloths leave the trees to defecate (Scientific American, 2014)",
+     "https://www.scientificamerican.com/article/why-sloths-leave-the-trees-to-defecate/"
+    ],
+    [
+     "Maned sloth (Anteater, Sloth & Armadillo Specialist Group, IUCN SSC)",
+     "https://www.xenarthrans.org/species/sloths/maned-sloth/"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Hero photo: maned sloth",
+     "author": "deboas (via iNaturalist)",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bradypus_torquatus_47881536.jpg"
+    },
+    {
+     "what": "Photo: maned sloth in the Atlantic Forest",
+     "author": "deboas (via iNaturalist)",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bradypus_torquatus_47880976.jpg"
+    }
+   ]
+  },
+  {
    "slug": "capuchin-monkey",
    "alt": "macaco-prego",
    "title": "Capuchin Monkey Facts: Diet, Tool Use and Pet Myths",

@@ -21,6 +21,55 @@
  },
  "posts": [
   {
+   "slug": "bicho-preguica",
+   "alt": "sloth-facts",
+   "title": "Bicho-preguiça: o que come, onde vive e curiosidades",
+   "desc": "Bicho-preguiça: o que come, por que é lento e por que só faz cocô uma vez por semana. Conheça a preguiça-de-coleira, ameaçada e só da Mata Atlântica.",
+   "h1": "Bicho-preguiça: o que come, onde vive e por que é tão lento",
+   "lede": "Calma, econômica e cheia de segredos no pelo, a preguiça tem uma espécie ameaçada que só existe na Mata Atlântica.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bradypus_torquatus_47881536.jpg/1280px-Bradypus_torquatus_47881536.jpg",
+   "hero_alt": "Preguiça-de-coleira (Bradypus torquatus) em uma árvore da Mata Atlântica",
+   "date": "2026-12-15",
+   "date_label": "15 de dezembro de 2026",
+   "excerpt": "Alimentação, lentidão, o cocô semanal e as ameaças à preguiça-de-coleira e à preguiça-comum da Mata Atlântica.",
+   "sources": [
+    [
+     "Ficha da espécie Bradypus torquatus, preguiça-de-coleira (ICMBio, Avaliação do Risco de Extinção)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_xenathra/pilosa/ficha_bradypus_torquatus.pdf"
+    ],
+    [
+     "Ficha da espécie Bradypus variegatus, preguiça-comum (ICMBio, Avaliação do Risco de Extinção)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_xenathra/pilosa/ficha_bradypus_variegartus.pdf"
+    ],
+    [
+     "Five things everyone should know about sloths (Universidade de Wisconsin-Madison, 2017)",
+     "https://news.cals.wisc.edu/2017/07/06/five-things-everyone-should-know-about-sloths"
+    ],
+    [
+     "Why sloths leave the trees to defecate (Scientific American, 2014)",
+     "https://www.scientificamerican.com/article/why-sloths-leave-the-trees-to-defecate/"
+    ],
+    [
+     "Maned sloth (Anteater, Sloth & Armadillo Specialist Group, IUCN SSC)",
+     "https://www.xenarthrans.org/species/sloths/maned-sloth/"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Foto de capa: preguiça-de-coleira",
+     "author": "deboas (via iNaturalist)",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bradypus_torquatus_47881536.jpg"
+    },
+    {
+     "what": "Foto: preguiça-de-coleira na Mata Atlântica",
+     "author": "deboas (via iNaturalist)",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bradypus_torquatus_47880976.jpg"
+    }
+   ]
+  },
+  {
    "slug": "macaco-prego",
    "alt": "capuchin-monkey",
    "title": "Macaco-prego: o que come, onde vive e pode ser domesticado?",
