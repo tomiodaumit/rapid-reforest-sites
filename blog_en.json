@@ -19,6 +19,54 @@
  },
  "posts": [
   {
+   "slug": "brazilwood-tree",
+   "alt": "pau-brasil",
+   "title": "Brazilwood Tree Facts: The Tree That Named Brazil",
+   "desc": "Brazilwood (pau-brasil) facts: the tree that gave Brazil its name, its red dye, why it's prized for violin bows and why it is now critically endangered.",
+   "h1": "Brazilwood: facts about the tree that gave Brazil its name",
+   "lede": "Prickly, red-hearted and crowned with yellow flowers, Brazil's national tree grows only in the Atlantic Forest and is now in serious trouble.",
+   "hero": "stock-forest-sunset.jpg",
+   "hero_alt": "Aerial view of Atlantic Forest at sunset with mountains in the distance",
+   "date": "2026-12-17",
+   "date_label": "December 17, 2026",
+   "excerpt": "How a red-dye tree named a country, why violin bows depend on it, and what's being done to save Brazil's national tree.",
+   "sources": [
+    [
+     "CoP20 Prop. 46: Transfer of Paubrasilia echinata to Appendix I (Government of Brazil, CITES, 2025)",
+     "https://cites.org/sites/default/files/documents/COP/20/prop/E-CoP20-Prop-46.pdf"
+    ],
+    [
+     "Over 80% of tree species unique to the Atlantic Forest are threatened (Agência FAPESP, 2024, in Portuguese; study in Science)",
+     "https://agencia.fapesp.br/mais-de-80-das-especies-de-arvores-exclusivas-da-mata-atlantica-estao-ameacadas-de-extincao/50617"
+    ],
+    [
+     "Pau-brasil: common uses (Embrapa, 2001, in Portuguese)",
+     "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/382895/1/fd160002.pdf"
+    ],
+    [
+     "Paubrasilia echinata, Brazilwood (University of Oxford, Plants 400)",
+     "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/op/Paubrasilia"
+    ],
+    [
+     "Federal Law 6,607 of December 7, 1978 (Brazilian Presidency, in Portuguese)",
+     "https://planalto.gov.br/ccivil_03/leis/l6607.htm"
+    ],
+    [
+     "Pernambuco CITES Annotation #10 Implementation FAQs (U.S. Fish and Wildlife Service)",
+     "https://www.fws.gov/question-answer/pernambuco-cites-annotation-10-implementation-faqs"
+    ],
+    [
+     "The tree that gave Brazil its name (New York Botanical Garden, 2014)",
+     "https://nybg.org/blogs/science-talk/2014/02/the-tree-that-gave-brazil-its-name"
+    ],
+    [
+     "Conservationists want to protect brazilwood. So why are musicians alarmed? (Al Jazeera, 2025)",
+     "https://www.aljazeera.com/news/longform/2025/11/18/conservationists-want-to-protect-brazilwood-so-why-are-musicians-alarmed"
+    ]
+   ],
+   "credits": []
+  },
+  {
    "slug": "sloth-facts",
    "alt": "bicho-preguica",
    "title": "Sloth Facts: What They Eat and Why They're So Slow",
