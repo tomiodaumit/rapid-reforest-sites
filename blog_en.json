@@ -25,8 +25,8 @@
    "desc": "Brazilwood (pau-brasil) facts: the tree that gave Brazil its name, its red dye, why it's prized for violin bows and why it is now critically endangered.",
    "h1": "Brazilwood: facts about the tree that gave Brazil its name",
    "lede": "Prickly, red-hearted and crowned with yellow flowers, Brazil's national tree grows only in the Atlantic Forest and is now in serious trouble.",
-   "hero": "stock-forest-sunset.jpg",
-   "hero_alt": "Aerial view of Atlantic Forest at sunset with mountains in the distance",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Caesalpinia-echinata.jpg",
+   "hero_alt": "Adult brazilwood tree (Paubrasilia echinata) in a park in Florianópolis, Brazil",
    "date": "2026-12-17",
    "date_label": "December 17, 2026",
    "excerpt": "How a red-dye tree named a country, why violin bows depend on it, and what's being done to save Brazil's national tree.",
@@ -64,7 +64,14 @@
      "https://www.aljazeera.com/news/longform/2025/11/18/conservationists-want-to-protect-brazilwood-so-why-are-musicians-alarmed"
     ]
    ],
-   "credits": []
+   "credits": [
+    {
+     "what": "Hero photo: adult brazilwood tree in Florianópolis",
+     "author": "Author and license on the file page",
+     "license": "free license",
+     "url": "https://commons.wikimedia.org/wiki/File:Caesalpinia-echinata.jpg"
+    }
+   ]
   },
   {
    "slug": "sloth-facts",

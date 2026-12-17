@@ -27,8 +27,8 @@
    "desc": "Pau-brasil: a árvore que deu nome ao Brasil. Veja características, onde vive, por que está em extinção, o uso em arcos de violino e como plantar.",
    "h1": "Pau-brasil: a árvore que deu nome ao Brasil",
    "lede": "Espinhosa, de madeira vermelha e flores amarelas, a árvore nacional só existe na Mata Atlântica e hoje está criticamente ameaçada.",
-   "hero": "stock-forest-sunset.jpg",
-   "hero_alt": "Mata Atlântica vista de cima ao entardecer, com montanhas ao fundo",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Caesalpinia-echinata.jpg",
+   "hero_alt": "Pau-brasil adulto (Paubrasilia echinata) em um parque de Florianópolis",
    "date": "2026-12-17",
    "date_label": "17 de dezembro de 2026",
    "excerpt": "Características, história, uso em arcos de violino, risco de extinção e como plantar a árvore nacional do Brasil.",
@@ -66,7 +66,14 @@
      "https://www.aljazeera.com/news/longform/2025/11/18/conservationists-want-to-protect-brazilwood-so-why-are-musicians-alarmed"
     ]
    ],
-   "credits": []
+   "credits": [
+    {
+     "what": "Foto de capa: pau-brasil adulto em Florianópolis",
+     "author": "Autor e licença na página do arquivo",
+     "license": "licença livre",
+     "url": "https://commons.wikimedia.org/wiki/File:Caesalpinia-echinata.jpg"
+    }
+   ]
   },
   {
    "slug": "bicho-preguica",
