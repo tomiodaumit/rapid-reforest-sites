@@ -21,6 +21,67 @@
  },
  "posts": [
   {
+   "slug": "biomas-brasileiros",
+   "alt": "brazil-biomes",
+   "title": "Biomas brasileiros: quais são e características de cada um",
+   "desc": "Conheça os 6 biomas brasileiros: Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal. Onde ficam, características e ameaças de cada um.",
+   "h1": "Biomas brasileiros: quais são e as características de cada um",
+   "lede": "Da maior floresta tropical do mundo aos campos do Sul, o Brasil tem seis biomas. Veja onde ficam, o que os torna únicos e por que todos precisam de proteção.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/4/47/Cerrado_-_Parque_Nacional_Chapada_dos_veadeiros.jpg",
+   "hero_alt": "Paisagem de Cerrado no Parque Nacional da Chapada dos Veadeiros, em Goiás",
+   "date": "2026-12-22",
+   "date_label": "22 de dezembro de 2026",
+   "excerpt": "Amazônia, Cerrado, Mata Atlântica, Caatinga, Pampa e Pantanal: tamanho, onde ficam, características e ameaças dos seis biomas do Brasil.",
+   "sources": [
+    [
+     "IBGE lança mapa inédito de biomas e sistema costeiro-marinho (Agência IBGE Notícias, 2019)",
+     "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/25798-ibge-lanca-mapa-inedito-de-biomas-e-sistema-costeiro-marinho.html"
+    ],
+    [
+     "Biomas (IBGE Educa)",
+     "https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18307-biomas"
+    ],
+    [
+     "IBGE retrata cobertura natural dos biomas do país de 2000 a 2018 (Agência IBGE Notícias, 2020)",
+     "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/28943-ibge-retrata-cobertura-natural-dos-biomas-do-pais-de-2000-a-2018.html"
+    ],
+    [
+     "No Dia do Cerrado, conheça as ações do governo federal para ampliar a conservação do bioma (Ministério do Meio Ambiente, via Agência Gov, 2025)",
+     "https://agenciagov.ebc.com.br/noticias/202509/no-dia-do-cerrado-conheca-as-acoes-do-governo-federal-para-ampliar-a-conservacao-do-bioma"
+    ],
+    [
+     "Cerrado (WWF, em inglês)",
+     "https://www.worldwildlife.org/places/cerrado/"
+    ],
+    [
+     "Destaques da Caatinga, Coleção 10 (MapBiomas, 2025)",
+     "https://brasil.mapbiomas.org/wp-content/uploads/sites/4/2025/09/Factsheet-Caatinga_C10_18.09_v2.pdf"
+    ],
+    [
+     "Mudanças climáticas ameaçam a Caatinga com desertificação e perda de espécies (Agência Senado, 2024)",
+     "https://www12.senado.leg.br/noticias/infomaterias/2024/02/mudancas-climaticas-ameacam-a-caatinga-com-desertificacao-e-perda-de-especies"
+    ],
+    [
+     "Avanço de monoculturas coloca Pampa em risco (Agência Senado, 2023)",
+     "https://www12.senado.leg.br/noticias/infomaterias/2023/12/avanco-de-monoculturas-coloca-pampa-em-risco"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Foto de capa: Cerrado no Parque Nacional da Chapada dos Veadeiros",
+     "author": "Autor e licença na página do arquivo",
+     "license": "licença livre",
+     "url": "https://commons.wikimedia.org/wiki/File:Cerrado_-_Parque_Nacional_Chapada_dos_veadeiros.jpg"
+    },
+    {
+     "what": "Foto: Caatinga em Queimadas, Paraíba",
+     "author": "Autor e licença na página do arquivo",
+     "license": "licença livre",
+     "url": "https://commons.wikimedia.org/wiki/File:Caatinga_-_S%C3%ADtio_Gravat%C3%A1_dos_Velez,_Queimadas_-_PB_.1.jpg"
+    }
+   ]
+  },
+  {
    "slug": "pau-brasil",
    "alt": "brazilwood-tree",
    "title": "Pau-brasil: características, história e risco de extinção",
