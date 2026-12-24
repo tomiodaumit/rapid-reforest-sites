@@ -21,6 +21,67 @@
  },
  "posts": [
   {
+   "slug": "desmatamento",
+   "alt": "deforestation",
+   "title": "Desmatamento: o que é, causas, consequências e dados",
+   "desc": "O que é desmatamento, quais são as causas e as consequências, e como está o desmatamento na Amazônia e na Mata Atlântica, com dados do INPE e MapBiomas.",
+   "h1": "Desmatamento: o que é, causas, consequências e como combater",
+   "lede": "O desmatamento muda o clima, seca rios e deixa animais sem casa. Veja o que é, por que acontece, como está no Brasil hoje e como o reflorestamento ajuda.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/DeforestationBR163.jpg/1280px-DeforestationBR163.jpg",
+   "hero_alt": "Vista do alto da floresta amazônica com áreas desmatadas e fumaça de queimadas, na região da rodovia BR-163",
+   "date": "2026-12-24",
+   "date_label": "24 de dezembro de 2026",
+   "excerpt": "Causas, consequências e os números mais recentes do desmatamento no mundo, no Brasil, na Amazônia e na Mata Atlântica, e o que o reflorestamento pode fazer.",
+   "sources": [
+    [
+     "Desmatamento global desacelera, mas florestas seguem sob pressão: Avaliação dos Recursos Florestais 2025 (FAO, 2025, em inglês)",
+     "https://www.fao.org/newsroom/detail/global-deforestation-slows--but-forests-remain-under-pressure--fao-report-shows/en"
+    ],
+    [
+     "Relatório Anual do Desmatamento no Brasil, RAD2025 (MapBiomas, 2026)",
+     "https://alerta.mapbiomas.org/wp-content/uploads/sites/16/2026/10/RAD2025_12.06.26-1.pdf"
+    ],
+    [
+     "Desmatamento no Brasil cai 20,6% em 2025 e fica abaixo de 1 milhão de hectares (Olhar Digital, 2026)",
+     "https://olhardigital.com.br/2026/05/27/ciencia-e-espaco/desmatamento-no-brasil-cai-206-em-2025-e-fica-abaixo-de-1-milhao-de-hectares-pela-primeira-vez-desde-2019/"
+    ],
+    [
+     "Queda de 41,8%: Inpe detalha menor taxa de desmatamento da série histórica na Amazônia (Portal Amazônia, com dados do INPE, 2026)",
+     "https://portalamazonia.com/meio-ambiente/queda-desmatamento-amazonia-inpe/"
+    ],
+    [
+     "Desmatamento na Mata Atlântica cai 40% e atinge menor nível histórico (Agência Gov, 2026)",
+     "https://agenciagov.ebc.com.br/noticias/202606/desmatamento-na-mata-atlantica-cai-40-e-atinge-menor-nivel-historico"
+    ],
+    [
+     "Desmatamento da Mata Atlântica tem queda de 28% em um ano (Agência Brasil, 2026)",
+     "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-05/desmatamento-da-mata-atlantica-tem-queda-de-28-em-um-ano"
+    ],
+    [
+     "Emissão líquida de poluentes no país cai ao menor nível desde 2012, dados do SEEG (Agência Brasil, via Sul21, 2026)",
+     "https://sul21.com.br/noticias/meio-ambiente/2026/10/emissao-liquida-de-poluentes-no-pais-cai-ao-menor-nivel-desde-2012/"
+    ],
+    [
+     "Biomas (IBGE Educa)",
+     "https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18307-biomas"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Foto de capa: desmatamento e queimadas na Amazônia, região da BR-163",
+     "author": "Autor e licença na página do arquivo",
+     "license": "licença livre",
+     "url": "https://commons.wikimedia.org/wiki/File:DeforestationBR163.jpg"
+    },
+    {
+     "what": "Foto: morro de Mata Atlântica desmatado em Jacarepaguá, Rio de Janeiro",
+     "author": "Alex Rio Brazil",
+     "license": "domínio público",
+     "url": "https://commons.wikimedia.org/wiki/File:Hillside_deforestation_in_Rio_de_Janeiro.jpg"
+    }
+   ]
+  },
+  {
    "slug": "biomas-brasileiros",
    "alt": "brazil-biomes",
    "title": "Biomas brasileiros: quais são e características de cada um",

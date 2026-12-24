@@ -19,6 +19,67 @@
  },
  "posts": [
   {
+   "slug": "deforestation",
+   "alt": "desmatamento",
+   "title": "What Is Deforestation? Causes, Effects and Brazil Data",
+   "desc": "What is deforestation? Its main causes and effects, plus the latest data on deforestation in Brazil, the Amazon and the Atlantic Forest, and how to fix it.",
+   "h1": "What is deforestation? Causes, effects and how to stop it",
+   "lede": "Deforestation heats the climate, dries out rivers and leaves wildlife homeless. Here's what it is, why it happens, where Brazil stands today and how reforestation helps.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/DeforestationBR163.jpg/1280px-DeforestationBR163.jpg",
+   "hero_alt": "Aerial view of the Amazon rainforest with cleared areas and smoke from fires near the BR-163 highway, Brazil",
+   "date": "2026-12-24",
+   "date_label": "December 24, 2026",
+   "excerpt": "The causes and effects of deforestation, the latest figures for the world, Brazil, the Amazon and the Atlantic Forest, and what reforestation can do.",
+   "sources": [
+    [
+     "Global deforestation slows, but forests remain under pressure: Global Forest Resources Assessment 2025 (FAO, 2025)",
+     "https://www.fao.org/newsroom/detail/global-deforestation-slows--but-forests-remain-under-pressure--fao-report-shows/en"
+    ],
+    [
+     "Annual Report on Deforestation in Brazil, RAD2025 (MapBiomas, 2026, in Portuguese)",
+     "https://alerta.mapbiomas.org/wp-content/uploads/sites/16/2026/10/RAD2025_12.06.26-1.pdf"
+    ],
+    [
+     "Deforestation in Brazil falls 20.6% in 2025, below 1 million hectares (Olhar Digital, 2026, in Portuguese)",
+     "https://olhardigital.com.br/2026/05/27/ciencia-e-espaco/desmatamento-no-brasil-cai-206-em-2025-e-fica-abaixo-de-1-milhao-de-hectares-pela-primeira-vez-desde-2019/"
+    ],
+    [
+     "41.8% drop: INPE details the lowest Amazon deforestation rate on record (Portal Amazônia, with INPE data, 2026, in Portuguese)",
+     "https://portalamazonia.com/meio-ambiente/queda-desmatamento-amazonia-inpe/"
+    ],
+    [
+     "Atlantic Forest deforestation falls 40% to a record low (Agência Gov, 2026, in Portuguese)",
+     "https://agenciagov.ebc.com.br/noticias/202606/desmatamento-na-mata-atlantica-cai-40-e-atinge-menor-nivel-historico"
+    ],
+    [
+     "Atlantic Forest deforestation down 28% in one year (Agência Brasil, 2026, in Portuguese)",
+     "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-05/desmatamento-da-mata-atlantica-tem-queda-de-28-em-um-ano"
+    ],
+    [
+     "Brazil's net emissions fall to lowest level since 2012, SEEG data (Agência Brasil via Sul21, 2026, in Portuguese)",
+     "https://sul21.com.br/noticias/meio-ambiente/2026/10/emissao-liquida-de-poluentes-no-pais-cai-ao-menor-nivel-desde-2012/"
+    ],
+    [
+     "Biomes (IBGE Educa, in Portuguese)",
+     "https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18307-biomas"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Hero photo: deforestation and fires in the Amazon, BR-163 region",
+     "author": "Author and license on the file page",
+     "license": "free license",
+     "url": "https://commons.wikimedia.org/wiki/File:DeforestationBR163.jpg"
+    },
+    {
+     "what": "Photo: cleared Atlantic Forest hillside in Jacarepaguá, Rio de Janeiro",
+     "author": "Alex Rio Brazil",
+     "license": "public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Hillside_deforestation_in_Rio_de_Janeiro.jpg"
+    }
+   ]
+  },
+  {
    "slug": "brazil-biomes",
    "alt": "biomas-brasileiros",
    "title": "Biomes of Brazil: The 6 Brazilian Biomes Explained",
