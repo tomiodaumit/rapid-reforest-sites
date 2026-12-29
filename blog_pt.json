@@ -21,6 +21,75 @@
  },
  "posts": [
   {
+   "slug": "animais-em-extincao-no-brasil",
+   "alt": "endangered-animals-brazil",
+   "title": "Animais em extinção no Brasil: lista e espécies ameaçadas",
+   "desc": "Quantos animais estão em extinção no Brasil, por que a Mata Atlântica é o bioma mais afetado e 8 espécies ameaçadas, com dados da lista oficial de 2026.",
+   "h1": "Animais em extinção no Brasil: a lista oficial e as espécies da Mata Atlântica",
+   "lede": "O Brasil tem 790 espécies de animais ameaçadas de extinção, e a Mata Atlântica é o bioma mais atingido. Veja o que diz a lista oficial de 2026 e quais espécies correm mais risco.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/1/13/B._hypoxanthus_mother_and_infant.jpg",
+   "hero_alt": "Fêmea de muriqui-do-norte com o filhote agarrado ao corpo, entre galhos da Mata Atlântica em Caratinga, Minas Gerais",
+   "date": "2026-12-29",
+   "date_label": "29 de dezembro de 2026",
+   "excerpt": "A nova lista oficial de animais ameaçados, por que a Mata Atlântica tem mais espécies em risco e 8 animais que mostram o problema e a saída.",
+   "sources": [
+    [
+     "MMA atualiza Lista Nacional de Espécies da Fauna Ameaçadas de Extinção (Ministério do Meio Ambiente, via eCycle, 2026)",
+     "https://www.ecycle.com.br/mma-atualiza-lista-nacional-de-especies-da-fauna-ameacadas-de-extincao/"
+    ],
+    [
+     "Lista de fauna ameaçada tem 180 animais incluídos e 150 retirados (Agência Brasil, via TNH1, 2026)",
+     "https://www.tnh1.com.br/noticia/nid/lista-de-fauna-ameacada-tem-180-animais-incluidos-e-150-retirados/"
+    ],
+    [
+     "Lista da fauna ameaçada no Brasil (Metrópoles, 2026)",
+     "https://www.metropoles.com/ciencia/lista-da-fauna-ameacada-no-brasil"
+    ],
+    [
+     "Brasil tem mais de 3 mil espécies da flora ameaçadas de extinção (Imirante, com dados do MMA, 2026)",
+     "https://m.imirante.com/noticias/brasil/2026/11/17/brasil-3-mil-especies-ameacadas-extincao"
+    ],
+    [
+     "Metade das espécies ameaçadas de extinção estão na Mata Atlântica, dados do IBGE (National Geographic Brasil, 2023)",
+     "https://www.nationalgeographicbrasil.com/meio-ambiente/2023/05/especies-ameacadas-na-amazonia-aumentaram-em-mais-de-65-nos-ultimos-10-anos"
+    ],
+    [
+     "Mata Atlântica lidera ranking de biomas com mais espécies ameaçadas de extinção (Agência Brasil, via Itatiaia, 2023)",
+     "https://www.itatiaia.com.br/brasil/mata-atlantica-lidera-ranking-de-biomas-com-mais-especies-ameacadas-de-extincao/"
+    ],
+    [
+     "Sumário Executivo do PAN Primatas da Mata Atlântica e Preguiça-de-Coleira (ICMBio, 2019)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-primatas-ma-e-preguicas-de-coleira/1-ciclo/pan-primatas-e-preguica-da-ma-sumario.pdf"
+    ],
+    [
+     "Ficha da espécie Brachyteles arachnoides, muriqui-do-sul (ICMBio, Avaliação do Risco de Extinção)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/ATELIDAE/ficha_brachyteles_arachnoides.pdf"
+    ],
+    [
+     "De volta para a Mata Atlântica: a reintrodução do mutum-de-alagoas (Revista Pesquisa FAPESP, 2019)",
+     "https://revistapesquisa.fapesp.br/de-volta-para-a-mata-atlantica/"
+    ],
+    [
+     "Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), art. 29",
+     "https://planalto.gov.br/ccivil_03/leis/l9605.htm"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Foto de capa: muriqui-do-norte, mãe e filhote, na RPPN Feliciano Miguel Abdala, Caratinga (MG)",
+     "author": "Bart vanDorp",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:B._hypoxanthus_mother_and_infant.jpg"
+    },
+    {
+     "what": "Foto: mico-leão-dourado na Rebio Poço das Antas (RJ)",
+     "author": "Autor e licença na página do arquivo",
+     "license": "licença livre",
+     "url": "https://commons.wikimedia.org/wiki/File:Golden_Lion_Tamarin_Poco_das_Antas.jpg"
+    }
+   ]
+  },
+  {
    "slug": "desmatamento",
    "alt": "deforestation",
    "title": "Desmatamento: o que é, causas, consequências e dados",

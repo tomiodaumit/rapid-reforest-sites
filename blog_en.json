@@ -19,6 +19,75 @@
  },
  "posts": [
   {
+   "slug": "endangered-animals-brazil",
+   "alt": "animais-em-extincao-no-brasil",
+   "title": "Endangered Animals in Brazil: 2026 List and Key Species",
+   "desc": "How many animals are endangered in Brazil, why the Atlantic Forest is hit hardest, and 8 threatened species to know, using Brazil's official 2026 list.",
+   "h1": "Endangered Animals in Brazil: The Official List and Atlantic Forest Species",
+   "lede": "Brazil lists 790 threatened animal species, and the Atlantic Forest is the hardest-hit biome. Here's what the official 2026 list says and which species are most at risk.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/1/13/B._hypoxanthus_mother_and_infant.jpg",
+   "hero_alt": "Female northern muriqui with her infant clinging to her, among branches in the Atlantic Forest at Caratinga, Minas Gerais",
+   "date": "2026-12-29",
+   "date_label": "December 29, 2026",
+   "excerpt": "Brazil's new official list of threatened animals, why the Atlantic Forest has the most species at risk, and 8 animals that show the problem and the fix.",
+   "sources": [
+    [
+     "Brazil's Ministry of the Environment updates the national list of threatened fauna (via eCycle, 2026, in Portuguese)",
+     "https://www.ecycle.com.br/mma-atualiza-lista-nacional-de-especies-da-fauna-ameacadas-de-extincao/"
+    ],
+    [
+     "Threatened fauna list adds 180 animals and removes 150 (Agência Brasil, via TNH1, 2026, in Portuguese)",
+     "https://www.tnh1.com.br/noticia/nid/lista-de-fauna-ameacada-tem-180-animais-incluidos-e-150-retirados/"
+    ],
+    [
+     "Threatened fauna list in Brazil (Metrópoles, 2026, in Portuguese)",
+     "https://www.metropoles.com/ciencia/lista-da-fauna-ameacada-no-brasil"
+    ],
+    [
+     "Brazil has more than 3,000 threatened plant species (Imirante, with Ministry of the Environment data, 2026, in Portuguese)",
+     "https://m.imirante.com/noticias/brasil/2026/11/17/brasil-3-mil-especies-ameacadas-extincao"
+    ],
+    [
+     "Half of Brazil's threatened species are in the Atlantic Forest, IBGE data (National Geographic Brasil, 2023, in Portuguese)",
+     "https://www.nationalgeographicbrasil.com/meio-ambiente/2023/05/especies-ameacadas-na-amazonia-aumentaram-em-mais-de-65-nos-ultimos-10-anos"
+    ],
+    [
+     "Atlantic Forest tops the ranking of biomes with the most threatened species (Agência Brasil, via Itatiaia, 2023, in Portuguese)",
+     "https://www.itatiaia.com.br/brasil/mata-atlantica-lidera-ranking-de-biomas-com-mais-especies-ameacadas-de-extincao/"
+    ],
+    [
+     "National Action Plan for Atlantic Forest Primates and the Maned Sloth, executive summary (ICMBio, 2019, in Portuguese)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-primatas-ma-e-preguicas-de-coleira/1-ciclo/pan-primatas-e-preguica-da-ma-sumario.pdf"
+    ],
+    [
+     "Brachyteles arachnoides (southern muriqui) species assessment (ICMBio, in Portuguese)",
+     "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/primatas-brasileiros/arquivos/fichas_primatas/ATELIDAE/ficha_brachyteles_arachnoides.pdf"
+    ],
+    [
+     "Back to the Atlantic Forest: reintroducing the Alagoas curassow (Pesquisa FAPESP, 2019, in Portuguese)",
+     "https://revistapesquisa.fapesp.br/de-volta-para-a-mata-atlantica/"
+    ],
+    [
+     "Law 9,605 of 12 February 1998 (Environmental Crimes Law), art. 29 (in Portuguese)",
+     "https://planalto.gov.br/ccivil_03/leis/l9605.htm"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Hero photo: northern muriqui mother and infant, RPPN Feliciano Miguel Abdala, Caratinga, Brazil",
+     "author": "Bart vanDorp",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:B._hypoxanthus_mother_and_infant.jpg"
+    },
+    {
+     "what": "Photo: golden lion tamarin in Poço das Antas Biological Reserve, Rio de Janeiro",
+     "author": "Author and license on the file page",
+     "license": "free license",
+     "url": "https://commons.wikimedia.org/wiki/File:Golden_Lion_Tamarin_Poco_das_Antas.jpg"
+    }
+   ]
+  },
+  {
    "slug": "deforestation",
    "alt": "desmatamento",
    "title": "What Is Deforestation? Causes, Effects and Brazil Data",
