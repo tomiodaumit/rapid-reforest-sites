@@ -19,6 +19,67 @@
  },
  "posts": [
   {
+   "slug": "ipe-tree",
+   "alt": "ipe-amarelo",
+   "title": "Yellow Ipe Tree: When It Blooms and How to Grow It",
+   "desc": "Yellow ipe tree facts: which species carry the name, when the golden trumpet tree blooms, how to grow it from seed and its role in forest restoration.",
+   "h1": "The Yellow Ipe Tree: Brazil's Golden Trumpet Tree and How to Grow It",
+   "lede": "Every dry season the yellow ipe drops its leaves and covers itself in golden flowers. Here's which trees carry the name, when they bloom and how to grow one.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Handroanthus_albus_(Cham.)_Mattos.jpg",
+   "hero_alt": "Yellow ipe tree (Handroanthus albus), native to Brazil",
+   "date": "2026-12-31",
+   "date_label": "December 31, 2026",
+   "excerpt": "Which trees are called yellow ipe, when they bloom in each region, how to grow one from seed and why ipes matter for restoring the Atlantic Forest.",
+   "sources": [
+    [
+     "Brazilian Tree Species, vol. 1: Ipê-amarelo, Tabebuia alba (Embrapa, in Portuguese)",
+     "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140083/1/Especies-Arboreas-Brasileiras-vol-1-Ipe-Amarelo.pdf"
+    ],
+    [
+     "Brazilian Tree Species, vol. 2: Ipê-amarelo-miúdo, Tabebuia chrysotricha (Embrapa, in Portuguese)",
+     "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140793/1/Especies-Arboreas-Brasileiras-vol-2-Ipe-Amarelo-Miudo.pdf"
+    ],
+    [
+     "On Tree Day, meet the yellow ipê (City of Porto Alegre, SMAMUS, 2021, in Portuguese)",
+     "https://prefeitura.poa.br/smamus/noticias/no-dia-da-arvore-conheca-o-ipe-amarelo"
+    ],
+    [
+     "On Tree Day, which is Brazil's symbol tree? (National Geographic Brasil, with Fiocruz, 2024, in Portuguese)",
+     "https://www.nationalgeographicbrasil.com/meio-ambiente/2024/09/no-dia-da-arvore-descubra-qual-e-a-arvore-simbolo-do-brasil"
+    ],
+    [
+     "Plant of the month, April 2019: yellow ipê, Handroanthus serratifolius (UFMG Natural History Museum and Botanical Garden, in Portuguese)",
+     "https://www.ufmg.br/mhnjb/ceplamt/plantadomes/abril-de-2019-ipe-amarelo/"
+    ],
+    [
+     "CITES-listed Timber and Wood Updates (U.S. Fish and Wildlife Service)",
+     "https://www.fws.gov/question-answer/cites-listed-timber-and-wood-updates"
+    ],
+    [
+     "CITES CoP19 decisions and listings come into force (TRAFFIC, 2023)",
+     "https://traffic.org/news/cites-cop19-decisions-and-listings-come-into-force"
+    ],
+    [
+     "National symbols of Brazil (Wikipedia)",
+     "https://en.wikipedia.org/wiki/National_symbols_of_Brazil"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Hero photo: yellow ipe (Handroanthus albus)",
+     "author": "Author and license on the file page",
+     "license": "free license",
+     "url": "https://commons.wikimedia.org/wiki/File:Handroanthus_albus_(Cham.)_Mattos.jpg"
+    },
+    {
+     "what": "Photo: yellow ipe in bloom in Rui Barbosa Square, Curitiba",
+     "author": "Mathieu Bertrand Struck",
+     "license": "CC BY-SA 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Ipe-amarelo_curitiba.jpg"
+    }
+   ]
+  },
+  {
    "slug": "endangered-animals-brazil",
    "alt": "animais-em-extincao-no-brasil",
    "title": "Endangered Animals in Brazil: 2026 List and Key Species",

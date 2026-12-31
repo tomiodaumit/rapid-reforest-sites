@@ -21,6 +21,63 @@
  },
  "posts": [
   {
+   "slug": "ipe-amarelo",
+   "alt": "ipe-tree",
+   "title": "Ipê-amarelo: quando floresce, como plantar e curiosidades",
+   "desc": "Quando o ipê-amarelo floresce, por que perde as folhas, como plantar a partir de sementes e o papel da árvore no reflorestamento da Mata Atlântica.",
+   "h1": "Ipê-amarelo: quando floresce, como plantar e por que ele importa para a Mata Atlântica",
+   "lede": "Todo ano o ipê-amarelo perde as folhas e se cobre de flores douradas na época seca. Veja quais espécies recebem esse nome, quando o ipê floresce e como plantar.",
+   "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Handroanthus_albus_(Cham.)_Mattos.jpg",
+   "hero_alt": "Ipê-amarelo (Handroanthus albus), árvore nativa do Brasil",
+   "date": "2026-12-31",
+   "date_label": "31 de dezembro de 2026",
+   "excerpt": "Quais árvores são chamadas de ipê-amarelo, quando florescem em cada região, como plantar a partir de sementes e o papel do ipê no reflorestamento.",
+   "sources": [
+    [
+     "Espécies Arbóreas Brasileiras, vol. 1: Ipê-amarelo (Tabebuia alba) (Embrapa)",
+     "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140083/1/Especies-Arboreas-Brasileiras-vol-1-Ipe-Amarelo.pdf"
+    ],
+    [
+     "Espécies Arbóreas Brasileiras, vol. 2: Ipê-amarelo-miúdo (Tabebuia chrysotricha) (Embrapa)",
+     "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140793/1/Especies-Arboreas-Brasileiras-vol-2-Ipe-Amarelo-Miudo.pdf"
+    ],
+    [
+     "No Dia da Árvore, conheça o Ipê Amarelo (Prefeitura de Porto Alegre, SMAMUS, 2021)",
+     "https://prefeitura.poa.br/smamus/noticias/no-dia-da-arvore-conheca-o-ipe-amarelo"
+    ],
+    [
+     "No Dia da Árvore, descubra: qual é a árvore símbolo do Brasil? (National Geographic Brasil, com Fiocruz, 2024)",
+     "https://www.nationalgeographicbrasil.com/meio-ambiente/2024/09/no-dia-da-arvore-descubra-qual-e-a-arvore-simbolo-do-brasil"
+    ],
+    [
+     "Planta do mês, abril de 2019: ipê-amarelo, Handroanthus serratifolius (Museu de História Natural e Jardim Botânico da UFMG)",
+     "https://www.ufmg.br/mhnjb/ceplamt/plantadomes/abril-de-2019-ipe-amarelo/"
+    ],
+    [
+     "CITES-listed Timber and Wood Updates (U.S. Fish and Wildlife Service, em inglês)",
+     "https://www.fws.gov/question-answer/cites-listed-timber-and-wood-updates"
+    ],
+    [
+     "CITES CoP19 decisions and listings come into force (TRAFFIC, 2023, em inglês)",
+     "https://traffic.org/news/cites-cop19-decisions-and-listings-come-into-force"
+    ]
+   ],
+   "credits": [
+    {
+     "what": "Foto de capa: ipê-amarelo (Handroanthus albus)",
+     "author": "Autor e licença na página do arquivo",
+     "license": "licença livre",
+     "url": "https://commons.wikimedia.org/wiki/File:Handroanthus_albus_(Cham.)_Mattos.jpg"
+    },
+    {
+     "what": "Foto: ipê-amarelo florido na Praça Rui Barbosa, Curitiba",
+     "author": "Mathieu Bertrand Struck",
+     "license": "CC BY-SA 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Ipe-amarelo_curitiba.jpg"
+    }
+   ]
+  },
+  {
    "slug": "animais-em-extincao-no-brasil",
    "alt": "endangered-animals-brazil",
    "title": "Animais em extinção no Brasil: lista e espécies ameaçadas",
